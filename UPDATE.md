@@ -4,6 +4,8 @@
 
 ---
 
+Si el coach vive en ChatGPT Work en la nube (beta), «esta carpeta» es su Espacio: cada archivo es una Página titulada con su ruta, y crear, sustituir o editar un archivo es hacerlo en su Página (ver `AIOS/chatgpt-work-web.md` en el repositorio). Las reglas son las mismas.
+
 El coach ya está instalado en esta carpeta: mapas, skills, sistemas, plantillas y el contenido del usuario ya existen. Tu trabajo es traerlo a la última versión del repositorio aplicando **solo los cambios que le falten**, sin tocar nada de lo que es del usuario. En cuatro pasos.
 
 ## 1. Averigua desde qué versión partes

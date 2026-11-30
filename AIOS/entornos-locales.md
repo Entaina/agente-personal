@@ -9,7 +9,8 @@ Contrato de acceso a conversaciones y programación. El contenido canónico sigu
 - **GPT local**: ChatGPT Work o Codex en la app de escritorio, con acceso a la carpeta permanente del coach. Usa las herramientas nativas de tareas descritas abajo si están expuestas. El modelo GPT por sí solo no garantiza esas herramientas.
 - **Amazon Quick**: app de escritorio con la carpeta del coach conectada en Knowledge; sigue `AIOS/amazon-quick.md`. El arranque lo hace el agente Coach, y el historial y las rutinas son los de la app.
 - **Sin herramientas equivalentes**: explica la limitación. Puedes generar un registro parcial con la conversación actual y los archivos accesibles. No prometas leer otras sesiones ni programar tareas.
-- Web/cloud (incluida la versión web de Quick) y Antigravity quedan fuera de esta versión. No accedas a sus almacenes privados como alternativa.
+- **ChatGPT Work en la nube (beta)**: Work en la web, el móvil o la app de escritorio sin carpeta local. La memoria vive en las Páginas de un Espacio y el arranque en las instrucciones de un Proyecto; sigue `AIOS/chatgpt-work-web.md`.
+- El resto de modalidades web/cloud (incluida la versión web de Quick) y Antigravity quedan fuera de esta versión. No accedas a sus almacenes privados como alternativa.
 
 Al abrir el coach en otra app, verifica la carpeta real y lee su archivo de arranque: `CLAUDE.md` en Cowork y Claude Code, `AGENTS.md` en GPT y, en Amazon Quick, `AGENTS.md` a través del agente Coach, porque la app no lo carga sola. Ambos contienen las mismas instrucciones completas; no requieren una redirección entre ellos. Antes de operar sobre otras conversaciones, resuelve el identificador de proyecto y host correspondiente a esa carpeta mediante los metadatos disponibles (`list_projects` en GPT). Una coincidencia de título no identifica un proyecto. No crees un proyecto nuevo automáticamente si no encuentras el existente.
 
@@ -37,6 +38,10 @@ Lee `AIOS/claude-code.md` y ejecuta el lector local con la fecha fijada por Lear
 4. **Lee cada candidato** con `read_thread`, pasando el ID y host devueltos. Sigue el cursor de turnos (`page.nextCursor` cuando `page.hasMore` sea verdadero) hasta cubrir el día. Un hilo antiguo puede contener turnos de hoy. `updatedAt` ayuda a priorizar, pero no demuestra cuándo ocurrió cada hecho. Usa las fechas de los turnos o mensajes que realmente devuelva la herramienta.
 5. **Usa el contenido verificable**: algunas respuestas contienen `userMessage` y `agentMessage`, otras ofrecen resúmenes. Ignora razonamiento interno, comandos y salidas técnicas salvo evidencia indispensable. Un resumen no es una cita literal. `includeOutputs` y `maxOutputCharsPerItem` no convierten por sí solos el resultado en una transcripción completa. Si hay truncamiento, intenta una lectura más acotada con los parámetros admitidos; si persiste, declara cobertura parcial.
 6. **Comprueba el alcance del listado**: amplía `limit` si faltan candidatos. Sin paginación o garantía de totalidad, conserva la etiqueta de cobertura parcial. Registra también hosts/fuentes no disponibles y páginas fallidas. No declares completo un día basándote solo en que terminaste una llamada.
+
+### ChatGPT Work en la nube (beta)
+
+No hay lectura fiable de conversaciones anteriores. La fuente es el registro de sesiones del día, la Página «episodic/sesiones/AAAA-MM-DD.md» que el coach escribe durante cada conversación, más la conversación en curso; los extractos de la memoria de ChatGPT no cuentan como evidencia. Cobertura **Parcial: registro de sesiones**. Detalle en `AIOS/chatgpt-work-web.md`.
 
 ### Amazon Quick
 
@@ -88,7 +93,11 @@ Horario por defecto: 23:30 en la zona horaria del usuario, a confirmar. El equip
 
 Una sola rutina, creada desde un chat con el agente Coach, ejecuta las dos fases como en GPT; su prompt y sus condiciones están en `AIOS/amazon-quick.md`. La rutina corre en la nube, pero solo llega a la carpeta a través de la app: elige una hora con el equipo encendido y Quick abierto, no las 23:30 si el equipo se apaga antes. Su permiso de escritura cubre todas las carpetas conectadas; conecta solo la del coach. La hora de la rutina va en la zona horaria de la cuenta de Quick (Settings), no en una propia: si no coincide con la de `ME.md`, el usuario la cambia allí o la programación queda pendiente. Revisa con él la hora, la zona y los permisos que muestra Quick antes de aprobarla.
 
-No actives a la vez Cowork, Claude Code, GPT y Quick para revisar automáticamente la misma carpeta. Si el usuario cambia de app responsable, confirma y desactiva las tareas anteriores mediante su entorno antes de activar las nuevas. Si no puedes comprobar las del otro entorno, deja la activación pendiente. Cambiar de app para conversar no obliga a cambiar quién ejecuta la revisión nocturna.
+### ChatGPT Work en la nube (beta): una revisión conjunta en una tarea programada
+
+Una sola tarea programada, creada desde un chat en modo Work dentro del Proyecto del coach y dedicado a ella, ejecuta las dos fases como en GPT local, leyendo y escribiendo Páginas del Espacio. Corre en la nube: no necesita el equipo encendido. Su prompt y sus condiciones están en `AIOS/chatgpt-work-web.md`. Si se archiva o borra el chat donde se creó, la tarea se pausa.
+
+No actives a la vez Cowork, Claude Code, GPT, Quick y ChatGPT Work en la nube para revisar automáticamente la misma carpeta. Si el usuario cambia de app responsable, confirma y desactiva las tareas anteriores mediante su entorno antes de activar las nuevas. Si no puedes comprobar las del otro entorno, deja la activación pendiente. Cambiar de app para conversar no obliga a cambiar quién ejecuta la revisión nocturna.
 
 ## Verificación
 
