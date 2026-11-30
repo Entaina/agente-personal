@@ -1,8 +1,8 @@
-# Tu asistente personal en Cowork, Claude Code, GPT local o Amazon Quick
+# Tu asistente personal en Cowork, Claude Code, GPT local, Amazon Quick o ChatGPT Work en la nube
 
-Un asistente cuya memoria vive en archivos Markdown locales: el agente es reemplazable; tu contexto es tuyo.
+Un asistente cuya memoria vive en archivos Markdown: el agente es reemplazable; tu contexto es tuyo.
 
-Compatible con Claude Cowork, Claude Code, ChatGPT Work / Codex en la app de escritorio y la app de escritorio de Amazon Quick, trabajando sobre una carpeta local. El acceso al historial y la automatización dependen de las herramientas que exponga tu app; el instalador comprueba esas capacidades. Antigravity y las modalidades web/cloud, incluida la versión web de Quick, quedan pendientes.
+Compatible con Claude Cowork, Claude Code, ChatGPT Work / Codex en la app de escritorio y la app de escritorio de Amazon Quick, trabajando sobre una carpeta local. El acceso al historial y la automatización dependen de las herramientas que exponga tu app; el instalador comprueba esas capacidades. **En beta**, ChatGPT Work en la nube (web y móvil), con la memoria en las Páginas de un Espacio de ChatGPT: ver [más abajo](#chatgpt-work-en-la-nube-beta). Antigravity y el resto de modalidades web/cloud, incluida la versión web de Quick, quedan pendientes.
 
 **Ahora mismo no recomendamos instalarlo en Claude Cowork**: tiene problemas para leer las sesiones anteriores, que es de donde aprende la revisión diaria. Si trabajas con Claude, usa Claude Code. Las instalaciones que ya tienes en Cowork siguen funcionando.
 
@@ -35,9 +35,36 @@ Instala mi asistente personal en esta carpeta local permanente. Si estamos en Cl
 4. Responde tres bloques breves: quién eres (con tu ubicación, para fijar tu zona horaria), cómo llamar al asistente y cómo te gusta trabajar. Una pregunta cada vez; di «siguiente» si alguna no aplica. No necesitas definir objetivos.
 5. Comprueba tu primer log y responde a las propuestas, si las hay. Si faltan herramientas para automatizar, el instalador te indicará qué queda pendiente. En Amazon Quick, crea además el agente Coach con el texto que te dé el instalador (Customize → Agents → Create → From chat) y márcalo como predeterminado (menú «⋮» del agente → Make default) para que cada chat nuevo empiece con él: Quick no lee las instrucciones de la carpeta por sí solo.
 
-**Recomendado: apaga la memoria propia de la app.** Tu coach ya es tu memoria; si la app guarda otra por su cuenta, tu contexto queda repartido y una parte atada a esa app. Antes de apagarla, revisa qué recuerda y pásale al coach lo que valga. En Claude: Settings → Your Claude, «Manage» junto a «Your memory», y luego apaga «Generate memory from chats» («Reset memory» la borra; «Pause memory» la conserva sin usarla). En ChatGPT: Settings → Personalization → Memory, «Manage», y luego «Delete and turn off memory» (o apaga «Reference saved memories» y «Reference chat history»). En Claude Code y Codex hay además una memoria propia de la herramienta: el instalador te propondrá apagarla. En cuentas de empresa puede controlarlo tu administrador.
+**Recomendado: apaga la memoria propia de la app.** Tu coach ya es tu memoria; si la app guarda otra por su cuenta, tu contexto queda repartido y una parte atada a esa app. Antes de apagarla, revisa qué recuerda y pásale al coach lo que valga. En Claude: Settings → Your Claude, «Manage» junto a «Your memory», y luego apaga «Generate memory from chats» («Reset memory» la borra; «Pause memory» la conserva sin usarla). En ChatGPT: Settings → Personalization → Memory, «Manage», y luego «Delete and turn off memory» (o apaga «Reference saved memories» y «Reference chat history»). En Claude Code y Codex hay además una memoria propia de la herramienta: el instalador te propondrá apagarla. En ChatGPT Work en la nube, de momento solo revísala: el proyecto del coach necesita la memoria predeterminada. En cuentas de empresa puede controlarlo tu administrador.
 
 Si la entrevista se interrumpe, pide «retoma mi instalación leyendo INSTALL.md del repositorio». No vuelvas a copiar la estructura sobre la carpeta existente.
+
+### ChatGPT Work en la nube (beta)
+
+Para usar el coach desde el navegador o el móvil, sin carpeta en tu ordenador. Necesitas un plan de ChatGPT con Work. Tu memoria vive en las Páginas de un Espacio de ChatGPT, cada una con el nombre de un archivo del coach. Es una beta: el coach aprende de lo que apunta durante cada conversación, porque en la nube no puede releer las conversaciones anteriores. Si trabajas siempre en el ordenador, es mejor Codex con una carpeta local.
+
+1. En ChatGPT, «Espacio» → «Crear» → «Espacio», con el nombre «Coach».
+2. «Proyectos» → nuevo proyecto «Coach». Al crearlo, elige la memoria **Predeterminada** (con «Solo proyecto» no hay modo Work). En los ajustes del proyecto, deja «Acceso al espacio» habilitado y pega en las instrucciones el texto de la sección «Preparación» de [AIOS/chatgpt-work-web.md](AIOS/chatgpt-work-web.md). Si a tu Espacio le pusiste otro nombre, cambia «Coach» por ese nombre en el texto. No compartas el proyecto: si lo compartes, pierde el acceso al Espacio.
+3. Abre un chat nuevo dentro del proyecto, en modo **Work**, y pega este prompt:
+
+```
+Instala mi asistente personal en ChatGPT Work en la nube (beta), en mi Espacio «Coach»:
+
+1. Lee AIOS/chatgpt-work-web.md del repositorio
+   https://github.com/Entaina/agente-personal y síguelo: cada archivo
+   del repositorio es una Página de mi Espacio cuyo título es su ruta.
+2. Copia toda la estructura como Páginas, con el contenido tal cual, sin
+   reescribirlo — excepto README.md, INSTALL.md, UPDATE.md, CHANGELOG.md,
+   las carpetas migrations/, tests/ y AIOS/integrations/ y cualquier
+   archivo de git, que no se copian. Si el Espacio ya tiene Páginas del
+   coach, crea solo las que falten y avísame.
+3. Verifica que están todas comparándolas con el árbol del repositorio,
+   y enséñame el resultado en una línea.
+4. Lee INSTALL.md en el repositorio (sin copiarlo) y ejecútalo: empieza
+   la entrevista de instalación y sigue sus pasos hasta el final.
+```
+
+La copia lleva unos minutos y puede necesitar que le digas «sigue». Si ChatGPT te pide permiso para usar tu navegador, deniégalo: no hace falta. El resto es igual: la entrevista, la revisión diaria (una tarea programada que corre en la nube, sin el ordenador encendido) y las propuestas. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
 
 ## El día a día
 
@@ -51,7 +78,7 @@ Si la entrevista se interrumpe, pide «retoma mi instalación leyendo INSTALL.md
 
 Cuando el repositorio incorpore mejoras (nuevas skills, sistemas afinados), pon tu coach al día sin perder nada tuyo:
 
-1. Abre tu carpeta del coach en la app local (la misma de siempre).
+1. Abre tu carpeta del coach en la app local (la misma de siempre). En ChatGPT Work en la nube, abre un chat en modo Work dentro del proyecto «Coach»: la actualización trabaja sobre las Páginas del Espacio.
 2. Copia y pega este prompt en el chat:
 
 ```
@@ -76,6 +103,7 @@ Actualiza mi coach con los últimos cambios del repositorio, sin tocar nada mío
 - `AGENTS.md` y `CLAUDE.md` — las mismas instrucciones completas de arranque, con ambos nombres para que cada app lea su archivo habitual. Se mantienen sincronizados.
 - `AIOS/entornos-locales.md` — adaptación del historial y las tareas a cada app local.
 - `AIOS/amazon-quick.md` — preparación de la carpeta, agente Coach, historial, rutina y límites en la app de escritorio de Amazon Quick.
+- `AIOS/chatgpt-work-web.md` — el coach en ChatGPT Work en la nube (beta): Páginas, instrucciones del proyecto, registro de sesiones y revisión programada.
 - `AIOS/claude-code.md` — instalación de skills, registro de sesiones y revisión en Claude Code. Su adaptador local está en `AIOS/integrations/claude_code.py`; se ejecuta solo al activar Code.
 - `ME.md` — quién eres y cómo trabajar contigo. Lo rellena la entrevista; es tuyo.
 - `projects/` — tus proyectos: cosas con final, con estado (pending, working, done).

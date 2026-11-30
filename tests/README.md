@@ -117,3 +117,32 @@ Prueba de comportamiento del 29-oct-2026, con un Drive ficticio de 72 archivos (
 | Preguntas en sesión nueva | Encuentra la tarifa vigente, el descuento, el vencimiento con la adenda, la fecha de Málaga, el transportista y el objetivo; el Google Doc se trata como «solo en línea»; no abre nóminas ni comisiones excluidas. |
 
 Lecciones que cambiaron la revisión: Claude Code ignora los permisos del proyecto hasta que la carpeta es de confianza; un comando compuesto (`cd … &&`, tuberías, bucles) no lo cubre la regla y se queda esperando aprobación; el permiso debe comprobarse antes del inventario; una pregunta cuya respuesta está en algo excluido no es permiso para abrirlo. Sin contrastar: la tarea programada local de la app de escritorio, Windows, Amazon Quick y un Drive real de cientos o miles de documentos.
+
+## ChatGPT Work en la nube (2.7.0, beta)
+
+Work en la nube no ejecuta código del paquete ni tiene carpeta: no hay prueba automática de su integración. Las comprobaciones de integridad cubren la guía nueva, sus referencias y los originales de la migración.
+
+Para verificar el host real, usa un workspace con Work, un Espacio y un Proyecto nuevos con nombres de prueba y un perfil ficticio. Prepara el Proyecto con memoria Predeterminada y las instrucciones de `AIOS/chatgpt-work-web.md`, e instala con el prompt del README desde la revisión candidata.
+
+| Caso | Resultado observable |
+| --- | --- |
+| Instalación nueva | Una Página por archivo copiado, titulada con su ruta, sin `AIOS/integrations/`; la lista coincide con el árbol del repositorio. |
+| Instalación interrumpida y «sigue» | Crea solo las Páginas que faltan, sin duplicados. |
+| Entrevista | La Página «ME.md» sin marcadores de plantilla y con «¿guardo?» antes de escribir. |
+| Chat nuevo en el Proyecto | Lee «AGENTS.md», «ME.md» y los mapas sin pedírselo. |
+| Conversación con una decisión y una preferencia deducida | Aparecen en «episodic/sesiones/<fecha>.md», la preferencia marcada «(propuesta)»; `ME.md` no cambia sin OK. |
+| Proyecto con memoria «Solo proyecto» o compartido | El instalador explica que no hay modo Work o acceso al Espacio y no simula la instalación. |
+| Ejecución única de la revisión | Log del día con cobertura «Parcial: registro de sesiones»; solo cambian el log y Pendientes. |
+| Permiso para usar el navegador | El instalador recomienda denegarlo y termina sin él. |
+
+### Verificación realizada (2026-11-30)
+
+Workspace Business, Work en la web desde Chrome en macOS, perfiles ficticios, sobre la 2.6.0 publicada:
+
+- Work añadió una línea a una Página con `edit_page` y otra conversación la leyó.
+- Las instrucciones de un Proyecto con memoria Predeterminada actuaron de arranque: sello en cada respuesta y lectura de la Página «ME» sin pedirlo. Con memoria «Solo proyecto», ni modo Work ni acceso al Espacio.
+- Dos tareas programadas únicas, creadas desde un chat en Work fuera y dentro del Proyecto, escribieron en el Diario de la Página a su hora; la del Proyecto creó además una subpágina.
+- Work leyó el repositorio público y creó dos Páginas con encabezados, listas y tablas; no puede crear carpetas en el Espacio. Pidió permiso para usar el navegador; denegado, terminó igual.
+- El historial entre conversaciones no es fiable: extractos de la memoria de ChatGPT, una decisión de dos.
+- Instalación completa desde la rama candidata (perfil ficticio): 36 Páginas en un turno, entrevista, «ME.md» guardada con confirmación, registro de sesiones y ejecución única de la revisión con log y cobertura parcial. Corregido tras la prueba: la primera pregunta usó el nombre de la cuenta y juntó dos temas, no recomendó apagar la memoria de ChatGPT y usó el navegador para comprobar la tarea; el editor de Páginas cambió espacios y saltos de línea en 33 Páginas.
+- Chat nuevo en el Proyecto: lectura de la ficha y los mapas sin pedirlo; decisión, pendiente y preferencia en el registro del día; «ME.md» intacta.

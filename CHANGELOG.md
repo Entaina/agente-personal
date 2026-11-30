@@ -8,6 +8,26 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.7.0] - 2026-11-30
+
+El coach funciona en beta en ChatGPT Work en la nube, desde el navegador o el móvil y sin carpeta en tu ordenador. Tu memoria vive en las Páginas de un Espacio de ChatGPT, una por archivo, y el arranque en las instrucciones de un proyecto. La revisión diaria es una tarea programada que corre en la nube. Como allí el coach no puede releer las conversaciones anteriores, apunta lo importante en un registro de sesiones mientras hablas. Si ya usas el coach en local, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.7.0.md`.
+
+### Añadido
+
+- `AIOS/chatgpt-work-web.md` — guía de ChatGPT Work en la nube: archivos como Páginas tituladas con su ruta, preparación del Espacio y del proyecto, instalación por Páginas, registro de sesiones, revisión diaria como tarea programada, verificación y límites.
+
+### Cambiado
+
+- `AIOS/entornos-locales.md` — ChatGPT Work en la nube en el alcance, con su fuente de conversaciones (el registro de sesiones) y su programación.
+- `AIOS/mapa-contenido.md` — entrada de la guía nueva y, solo para la nube, el registro de sesiones (`episodic/sesiones/`) con su excepción en las reglas de escritura.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — instalación en ChatGPT Work en la nube, con su prompt.
+- INSTALL — paso 3 y prueba para ChatGPT Work en la nube.
+- UPDATE — en la nube, la carpeta es el Espacio y cada archivo, una Página.
+- Tests — originales 2.6.0 de la migración y su comprobación; casos de comportamiento de la beta.
+
 ## [2.6.0] - 2026-11-27
 
 Lo que descartas en la revisión diaria tiene su sitio. Si el rechazo corrige un hecho, el coach lo guarda en positivo donde corresponde; si es una regla, en tu `ME.md`; y si solo rechazas la propuesta, en un registro propio que los learners consultan antes de proponer, para no repetirte lo mismo. Así `ME.md` deja de llenarse de «no proponer…». Al actualizar, el coach te enseña las notas de ese tipo que ya tengas en `ME.md` y, con tu OK, las lleva a su sitio. Cómo actualizar, en `migrations/2.6.0.md`.
