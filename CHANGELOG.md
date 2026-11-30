@@ -8,6 +8,27 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.8.0] - 2026-11-30
+
+Seguimiento de adopción, en beta y opcional. Si lo activas («activa el seguimiento de adopción»), la revisión diaria deja una nota de cómo trabajas con la IA: una ficha por día con lo que se observa en tus conversaciones con el coach y, cada pocas fichas, una revisión de tu etapa (Curiosidad, Exploración, Experimentación o Integración) leída por lo que haces, no por cuánto lo usas. No te pregunta nada ni añade propuestas. La nota vive en tu carpeta y solo sale si tú la envías: «prepara el informe de adopción» compone uno para tu entrenador, sin nada de lo que hablas. Está pensado para quien entrena con entaina. Al actualizar no se activa. Cómo actualizar, en `migrations/2.8.0.md`.
+
+### Añadido
+
+- `AIOS/skills/nivel-adopcion/SKILL.md` — la skill: activar y desactivar, ficha diaria, revisión de etapa, enseñar la nota e informe para enviar.
+- `AIOS/skills/nivel-adopcion/references/rubrica.md` — las cuatro etapas, las siete dimensiones observables, la evidencia mínima por etapa, las reglas de lectura, qué bloquea y el estado de actividad.
+- `AIOS/skills/nivel-adopcion/references/formatos.md` — formatos de `episodic/adopcion/`: estado, ficha, revisión e informe.
+
+### Cambiado
+
+- `AIOS/systems/learning-system.md` — la skill en el sistema y un paso nuevo en la secuencia: con el seguimiento activo, la ficha y la revisión, sin propuestas.
+- `AIOS/mapa-skills.md` — entrada de `nivel-adopcion` en el Learning System.
+- `AIOS/mapa-contenido.md` — entrada de `episodic/adopcion/`, su excepción en las reglas de escritura y sus formatos en la tabla de plantillas.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — el seguimiento de adopción en «El día a día» y en «Qué hay en la carpeta».
+- Tests — originales 2.7.1 de la migración y su comprobación; casos de comportamiento del seguimiento.
+
 ## [2.7.1] - 2026-11-30
 
 En ChatGPT Work en la nube, el coach se ofrece a cerrar la conversación cuando parece terminada y, si aceptas, repasa lo apuntado y completa lo que faltó. Cerrar no es obligatorio: lo importante se apunta en el momento, así que una conversación que se queda abierta no se pierde. Y si un día quedó sin registro, en la siguiente conversación te pregunta una vez si hubo algo que guardar. En local no cambia el funcionamiento. Cómo actualizar, en `migrations/2.7.1.md`.

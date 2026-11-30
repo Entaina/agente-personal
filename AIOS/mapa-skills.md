@@ -9,6 +9,7 @@ Ver `systems/learning-system.md`. Revisión nocturna en las apps configuradas; e
 - **episodic-learner** — compone el log del día leyendo las conversaciones accesibles de Cowork, Claude Code, GPT local o Amazon Quick (ver `entornos-locales.md`) y mantiene los Pendientes de ME.md. El único que escribe directo. Triggers: `genera el log de hoy`, `cierra el día`, `reconstruye el log`.
 - **semantic-learner** — propone cambios a knowledge/ y a Quién soy/Goals de ME.md, con destino, cambio y fuente. No toca projects/. No aplica nada. Triggers: `propuestas semánticas`, `qué has aprendido de mí`.
 - **procedural-learner** — propone cambios a Preferencias/Reglas de ME.md y candidatas a skill cuando detecta patrones repetidos. No aplica nada. Triggers: `propuestas procedurales`, `qué deberías hacer distinto`.
+- **nivel-adopcion** — (beta, opcional) nota interna de cómo avanza el usuario en su adopción de la IA. Con el seguimiento activo, cada día deja una ficha de lo que se observa en sus conversaciones y cada pocas fichas revisa su etapa (Curiosidad, Exploración, Experimentación, Integración) por conducta. Escribe solo en `episodic/adopcion/`; no propone ni se presenta. A demanda, enseña la nota y prepara el informe para su entrenador. Triggers: `activa el seguimiento de adopción`, `desactiva el seguimiento de adopción`, `cómo voy con la IA`, `prepara el informe de adopción`.
 
 ## Skills — las capacidades del coach, gestionadas
 

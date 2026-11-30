@@ -169,6 +169,26 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(file=relative):
                 self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
 
+    def test_adoption_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.7.1.json").read_text())
+        directory = ROOT / "migrations/2.8.0/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_adoption_skill_is_opt_in(self):
+        skill = (SKILLS / "nivel-adopcion/SKILL.md").read_text()
+        system = (ROOT / "AIOS/systems/learning-system.md").read_text()
+        self.assertIn("activo: sí", system)
+        self.assertIn("No crees `episodic/adopcion/`", (ROOT / "migrations/2.8.0.md").read_text())
+        self.assertFalse((ROOT / "episodic/adopcion").exists())
+        for reference in ("references/rubrica.md", "references/formatos.md"):
+            with self.subTest(reference=reference):
+                self.assertIn(reference, skill)
+                self.assertTrue((SKILLS / "nivel-adopcion" / reference).is_file())
+
     def test_previous_migrations_remain_unchanged(self):
         for relative, digest in BASELINE["historical_migrations"].items():
             with self.subTest(file=relative):

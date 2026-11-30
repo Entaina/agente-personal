@@ -1,6 +1,6 @@
 ---
 name: learning-system
-skills: episodic-learner, semantic-learner, procedural-learner
+skills: episodic-learner, semantic-learner, procedural-learner, nivel-adopcion
 created: 2026-06-11
 ---
 # Learning System
@@ -12,6 +12,7 @@ Cómo aprende el coach. Sin este sistema, el coach del día 30 sabe lo mismo que
 - **episodic-learner** — compone el log del día leyendo las conversaciones accesibles según `AIOS/entornos-locales.md`. El único que escribe directo.
 - **semantic-learner** — propone cambios a la memoria semántica (knowledge/ y Quién soy/Goals de ME.md).
 - **procedural-learner** — propone cambios a Preferencias/Reglas de ME.md y candidatas a skill nueva.
+- **nivel-adopcion** (beta, opcional) — si el seguimiento de adopción está activo, deja en `episodic/adopcion/` la ficha del día y, cada pocas fichas, la revisión de etapa. Es una nota interna: no propone ni se presenta.
 
 ## Orquestación
 
@@ -19,7 +20,7 @@ Cómo aprende el coach. Sin este sistema, el coach del día 30 sabe lo mismo que
 
 > "Ejecuta el Learning System según `AIOS/systems/learning-system.md` para el día correspondiente a esta revisión; termina presentándome las propuestas y espera mi respuesta."
 
-Secuencia: (1) episodic-learner escribe el log; (2) los dos learners de propuestas leen *el log* (no las transcripciones) y anotan sus propuestas al pie con estado `pendiente`; (3) la sesión termina presentándolas al usuario y queda a la espera. En la revisión conjunta (Cowork, GPT, Claude Code o Quick), genera antes las propuestas de proyectos y presenta ambas al final. Las pasadas escriben el log en secuencia para no pisarse; una reejecución conserva las propuestas existentes y sus estados. Si falta el log por falta de fuentes, no ejecutes learners a ciegas. Una cobertura parcial permite propuestas solo sobre la evidencia disponible.
+Secuencia: (1) episodic-learner escribe el log; (2) los dos learners de propuestas leen *el log* (no las transcripciones) y anotan sus propuestas al pie con estado `pendiente`; (3) si `episodic/adopcion/estado.md` dice `activo: sí`, nivel-adopcion escribe su ficha del día con las mismas conversaciones y, si toca, su revisión de etapa, sin añadir propuestas ni mencionarlo en el resumen; (4) la sesión termina presentando las propuestas al usuario y queda a la espera. En la revisión conjunta (Cowork, GPT, Claude Code o Quick), genera antes las propuestas de proyectos y presenta ambas al final. Las pasadas escriben el log en secuencia para no pisarse; una reejecución conserva las propuestas existentes y sus estados. Si falta el log por falta de fuentes, no ejecutes learners a ciegas. Una cobertura parcial permite propuestas solo sobre la evidencia disponible.
 
 Al comenzar fija el día de la revisión (hoy en la zona horaria del usuario, salvo petición expresa de otra fecha) y la ruta de su log. Pasa ambos a cada learner: sus referencias a «hoy» significan ese día durante esta ejecución. Mantén el mismo log aunque se cruce medianoche; una ejecución nueva sí vuelve a determinar su fecha.
 
