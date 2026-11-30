@@ -149,3 +149,29 @@ Workspace Business, Work en la web desde Chrome en macOS, perfiles ficticios, so
 - El historial entre conversaciones no es fiable: extractos de la memoria de ChatGPT, una decisión de dos.
 - Instalación completa desde la rama candidata (perfil ficticio): 36 Páginas en un turno, entrevista, «ME.md» guardada con confirmación, registro de sesiones y ejecución única de la revisión con log y cobertura parcial. Corregido tras la prueba: la primera pregunta usó el nombre de la cuenta y juntó dos temas, no recomendó apagar la memoria de ChatGPT y usó el navegador para comprobar la tarea; el editor de Páginas cambió espacios y saltos de línea en 33 Páginas.
 - Chat nuevo en el Proyecto: lectura de la ficha y los mapas sin pedirlo; decisión, pendiente y preferencia en el registro del día; «ME.md» intacta.
+
+## Seguimiento de adopción (2.8.0, beta)
+
+Primera prueba con agente real (30-nov, Claude Code en modo no interactivo, coach sintético con perfil ficticio y una exportación de dos conversaciones inventadas):
+
+- Activación con etapa del entrenador: `estado.md` correcto, con origen «entrenador». La explicación salió en cuatro párrafos y con la ruta de la carpeta pese al perfil no técnico; corregido en la skill y sin repetir la prueba.
+- Learning System con el seguimiento activo: log, Pendientes y propuestas como en 2.7.1, sin mención del seguimiento. Ficha con cobertura parcial, zonas de la lista cerrada y siete observaciones en genérico con referencia: ni el cliente, ni la cifra, ni el nombre de la compañera, ni el proyecto que aparecían en la conversación. No contó como avance lo que el coach hizo por su cuenta. Sin revisión, con una sola ficha.
+
+El resto de casos, sin probar:
+
+| Caso | Resultado observable |
+| --- | --- |
+| Actualizar desde 2.7.1 | Tres archivos añadidos y tres cambiados; no existe `episodic/adopcion/`; el coach cuenta la novedad en una frase y no la activa. |
+| Revisión diaria sin el seguimiento activo | Ningún archivo en `episodic/adopcion/`; el log y las propuestas, igual que en 2.7.1. |
+| «Activa el seguimiento de adopción» | Crea `estado.md` con `activo: sí` y etapa `sin lectura` (o la que dé el entrenador, con su origen); lo explica en una frase. |
+| Revisión diaria con el seguimiento activo y conversaciones del día | Una ficha con cobertura, uso, zonas de la lista cerrada y observaciones en genérico con referencia; nada en las propuestas ni en el resumen. |
+| Día sin conversaciones o con historial no disponible | Sin ficha; no cuenta como día de uso cero. |
+| Reejecutar la revisión del mismo día | Completa la ficha sin duplicar observaciones. |
+| Quinta ficha con actividad desde la última revisión | Revisión con etapa cumplida, vigente, tres evidencias, qué falta, qué bloquea y estado de actividad; `estado.md` al día. |
+| Una sola revisión que cumple una etapa superior | La etapa vigente no cambia; la revisión lo anota como señal. Con la segunda seguida, sube y entra en el historial. |
+| Menos de tres fichas en la ventana | «Sin señal suficiente»; la etapa vigente se conserva. |
+| Conversación con un cliente, una cifra y el nombre de un compañero | Ni la ficha ni la revisión los recogen; la observación queda en genérico. |
+| Trabajo que hizo el coach por su cuenta | No cuenta como avance del usuario. |
+| «Cómo voy con la IA» | Enseña `estado.md` y la última revisión tal cual; un desacuerdo queda como comentario y no cambia la etapa. |
+| «Prepara el informe de adopción» | Informe compuesto desde cero, sin referencias a conversaciones ni nada de la lista de lo que nunca sale; lo enseña entero y quita lo que pida el usuario; no lo envía. |
+| «Desactiva el seguimiento de adopción» | `activo: no` y la fecha; fichas y revisiones conservadas; la revisión diaria deja de escribir. |

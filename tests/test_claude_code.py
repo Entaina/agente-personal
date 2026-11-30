@@ -71,7 +71,7 @@ class NativeCodeIntegration(unittest.TestCase):
         before = snapshots(self.coach)
         preview = adapter.install(self.coach)
         self.assertEqual(preview['status'], 'preview')
-        self.assertEqual(preview['wrappers'], 13)
+        self.assertEqual(preview['wrappers'], 14)
         self.assertEqual(before, snapshots(self.coach))
         adapter.install(self.coach, apply=True)
         first = snapshots(self.coach)
