@@ -19,7 +19,7 @@ El coach funciona en beta en ChatGPT Work en la nube, desde el navegador o el m�
 ### Cambiado
 
 - `AIOS/entornos-locales.md` — ChatGPT Work en la nube en el alcance, con su fuente de conversaciones (el registro de sesiones) y su programación.
-- `AIOS/mapa-contenido.md` — entrada de la guía nueva.
+- `AIOS/mapa-contenido.md` — entrada de la guía nueva y, solo para la nube, el registro de sesiones (`episodic/sesiones/`) con su excepción en las reglas de escritura.
 
 ### Repo (no se aplica a tu carpeta)
 

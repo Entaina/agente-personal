@@ -4,7 +4,7 @@
 
 ---
 
-Si el coach vive en ChatGPT Work en la nube (beta), «esta carpeta» es su Espacio: cada archivo es una Página titulada con su ruta, y crear, sustituir o editar un archivo es hacerlo en su Página (ver `AIOS/chatgpt-work-web.md` en el repositorio). Las reglas son las mismas, con un matiz: las Páginas no conservan los espacios ni los saltos de línea exactos, así que al comparar una Página con un original compara el contenido e ignora esas diferencias.
+Si el coach vive en ChatGPT Work en la nube (beta), «esta carpeta» es su Espacio: cada archivo es una Página titulada con su ruta, y crear, sustituir o editar un archivo es hacerlo en su Página (ver `AIOS/chatgpt-work-web.md` en el repositorio). Las reglas son las mismas, con un matiz: las Páginas no conservan los espacios ni los saltos de línea exactos, así que al comparar una Página con un original compara el contenido e ignora esas diferencias. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se crea como Página.
 
 El coach ya está instalado en esta carpeta: mapas, skills, sistemas, plantillas y el contenido del usuario ya existen. Tu trabajo es traerlo a la última versión del repositorio aplicando **solo los cambios que le falten**, sin tocar nada de lo que es del usuario. En cuatro pasos.
 
