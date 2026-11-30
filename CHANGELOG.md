@@ -10,11 +10,11 @@ Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `p
 
 ## [2.9.0] - 2026-11-30
 
-El coach funciona en beta en Microsoft 365 Copilot, con Copilot Cowork, para quien trabaja en una empresa que solo permite Microsoft. Tu memoria vive en una carpeta de tu OneDrive, con los mismos archivos Markdown que en las demás apps, y el arranque en las instrucciones de un proyecto de Cowork. La revisión diaria es una automatización de Cowork que corre en la nube de Microsoft. Copilot no puede descargar nada de GitHub: el coach entra como un ZIP que adjuntas o que te llega por correo. Como Cowork no relee las tareas anteriores, el coach apunta lo importante en un registro de sesiones mientras trabajas, y cada vez que guarda algo Copilot te pide aprobación. Si ya usas el coach en otra app, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.9.0.md`.
+El coach funciona en beta en Microsoft 365 Copilot, con Copilot Cowork, para quien trabaja en una empresa que solo permite Microsoft. Tu memoria vive en una carpeta de tu OneDrive, con los mismos archivos Markdown que en las demás apps, y el arranque en las instrucciones de un proyecto de Cowork. La revisión diaria es una automatización de Cowork que corre en la nube de Microsoft y solo escribe el log del día: lo que proponga para tus pendientes te lo enseña el coach en la siguiente tarea. Copilot no puede descargar nada de GitHub: el coach entra como un ZIP que adjuntas o que te llega por correo. Como Cowork no relee las tareas anteriores, el coach apunta lo importante en un registro de sesiones mientras trabajas, y cada vez que guarda algo Copilot te pide aprobación. Si ya usas el coach en otra app, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.9.0.md`.
 
 ### Añadido
 
-- `AIOS/microsoft-copilot.md` — guía de Microsoft 365 Copilot: la carpeta de OneDrive, cómo se escribe (archivo entero, leído justo antes), las aprobaciones, la preparación del proyecto, la instalación desde el ZIP, el registro de sesiones, la revisión diaria como automatización con «Permitir siempre» en su primera ejecución, la actualización, la verificación y los límites.
+- `AIOS/microsoft-copilot.md` — guía de Microsoft 365 Copilot: la carpeta de OneDrive, cómo se escribe (archivo entero, leído justo antes), las aprobaciones, la preparación del proyecto, la instalación desde el ZIP, el registro de sesiones, la revisión diaria como automatización que escribe solo el log del día (con «Permitir siempre cargar archivos nuevos» en su primera ejecución y los cambios de Pendientes en el log, para que el coach los pase a `ME.md` contigo), la actualización, la verificación y los límites.
 
 ### Cambiado
 

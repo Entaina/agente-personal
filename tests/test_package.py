@@ -189,7 +189,7 @@ class PackageIntegrity(unittest.TestCase):
 
     def test_copilot_guide_keeps_memory_out_of_project_context(self):
         guide = (ROOT / "AIOS/microsoft-copilot.md").read_text()
-        for expected in ("Contexto del proyecto", "Misma conversación", "Permitir siempre", "episodic/sesiones/AAAA-MM-DD.md", "ZIP"):
+        for expected in ("Contexto del proyecto", "Misma conversación", "Permitir siempre cargar archivos nuevos", "Para Pendientes", "episodic/sesiones/AAAA-MM-DD.md", "ZIP"):
             with self.subTest(expected=expected):
                 self.assertIn(expected, guide)
         self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/mapa-contenido.md").read_text())

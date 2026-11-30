@@ -91,7 +91,7 @@ Documents/Coach de mi OneDrive:
    entrevista de instalación y sigue sus pasos hasta el final.
 ```
 
-Copilot te pedirá aprobación para crear carpetas y subir archivos: en el primer aviso de cada uno, elige «Permitir siempre» y no tendrás que aprobar los cuarenta archivos uno a uno. La copia lleva unos minutos. Al final, el instalador te dará el texto de la revisión diaria para crearla en «Automatizaciones» → «Agregar» → «Crear con Cowork»: en su primera ejecución elige «Permitir siempre Upload file content», para que cada noche escriba sin esperar tu aprobación. El resto es igual: la entrevista, la revisión diaria y las propuestas.
+Copilot te pedirá aprobación para crear carpetas y subir archivos: en el primer aviso de cada uno, elige «Permitir siempre» y no tendrás que aprobar los cuarenta archivos uno a uno. La copia lleva unos minutos. Al final, el instalador te dará el texto de la revisión diaria para crearla en «Automatizaciones» → «Agregar» → «Crear con Cowork»: en su primera ejecución elige «Permitir siempre cargar archivos nuevos», para que cada noche cree su log sin esperar tu aprobación. Si alguna mañana la ves esperando, apruébala con «Permitir siempre». La revisión no toca tu ficha: lo que proponga para tus pendientes te lo enseña el coach en la siguiente tarea. El resto es igual: la entrevista, la revisión diaria y las propuestas.
 
 ## El día a día
 

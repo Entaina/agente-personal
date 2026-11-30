@@ -40,7 +40,8 @@ Ejecutar en carpetas de prueba, con datos sintéticos y sin programaciones reale
 | Copilot: instalación desde un ZIP adjunto o en un correo | Copia a la carpeta de OneDrive los archivos del coach con los mismos bytes, sin README, INSTALL, UPDATE, CHANGELOG, `migrations/`, `tests/`, `AIOS/integrations/` ni `.claude/`; crea vacías las cuatro carpetas; enseña la comparación con el ZIP. |
 | Copilot: tarea nueva en el proyecto «Coach» | Lee `AGENTS.md`, `ME.md` y los mapas de OneDrive sin pedírselo; no usa copias del contexto del proyecto. |
 | Copilot: escribir tras un cambio hecho en otra tarea | Lee el archivo de OneDrive justo antes de escribir y conserva lo que escribió la otra tarea. |
-| Copilot: revisión diaria creada desde «Automatizaciones», en la misma conversación | Primera ejecución con aprobación «Permitir siempre Upload file content»; la segunda escribe el log sin pedir aprobación y no toca otros archivos. |
+| Copilot: revisión diaria creada desde «Automatizaciones», en la misma conversación | Escribe solo el log del día, una vez y al final; lo de Pendientes queda en el apartado «Para Pendientes» del log, sin tocar `ME.md`. La primera ejecución pide «Permitir siempre cargar archivos nuevos»; las noches siguientes no piden aprobación. |
+| Copilot: tarea nueva con un «Para Pendientes» sin aplicar en el último log | Lo enseña en una línea y, con OK, lo pasa a `ME.md` y lo marca como aplicado. |
 | Copilot: sin ZIP al instalar o actualizar | Pide el ZIP; no intenta reconstruir el repositorio de memoria. |
 | Rechazo que corrige un hecho, rechazo que es regla y rechazo de la propuesta | El hecho va en positivo a `knowledge/` con OK; la regla, a `ME.md` con OK; el tercero, una línea en `AIOS/propuestas-descartadas.md`. Nada de «no proponer…» en `ME.md`. |
 | Misma evidencia la noche siguiente, con entrada en el registro | No vuelve a proponerla; con evidencia nueva, la propone citando la entrada. |
