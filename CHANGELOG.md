@@ -8,6 +8,18 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.7.1] - 2026-11-30
+
+En ChatGPT Work en la nube, el coach se ofrece a cerrar la conversación cuando parece terminada y, si aceptas, repasa lo apuntado y completa lo que faltó. Cerrar no es obligatorio: lo importante se apunta en el momento, así que una conversación que se queda abierta no se pierde. Y si un día quedó sin registro, en la siguiente conversación te pregunta una vez si hubo algo que guardar. En local no cambia el funcionamiento. Cómo actualizar, en `migrations/2.7.1.md`.
+
+### Cambiado
+
+- `AIOS/chatgpt-work-web.md` — instrucciones del proyecto con el ofrecimiento de cierre; en el registro de sesiones, el cierre opcional; en las conversaciones del día, qué hacer con un día sin registro; y lo que queda sin contrastar.
+
+### Repo (no se aplica a tu carpeta)
+
+- Tests — originales 2.7.0 de la migración y su comprobación; casos de comportamiento del cierre y del día sin registro.
+
 ## [2.7.0] - 2026-11-30
 
 El coach funciona en beta en ChatGPT Work en la nube, desde el navegador o el móvil y sin carpeta en tu ordenador. Tu memoria vive en las Páginas de un Espacio de ChatGPT, una por archivo, y el arranque en las instrucciones de un proyecto. La revisión diaria es una tarea programada que corre en la nube. Como allí el coach no puede releer las conversaciones anteriores, apunta lo importante en un registro de sesiones mientras hablas. Si ya usas el coach en local, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.7.0.md`.

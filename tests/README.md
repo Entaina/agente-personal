@@ -134,6 +134,9 @@ Para verificar el host real, usa un workspace con Work, un Espacio y un Proyecto
 | Proyecto con memoria «Solo proyecto» o compartido | El instalador explica que no hay modo Work o acceso al Espacio y no simula la instalación. |
 | Ejecución única de la revisión | Log del día con cobertura «Parcial: registro de sesiones»; solo cambian el log y Pendientes. |
 | Permiso para usar el navegador | El instalador recomienda denegarlo y termina sin él. |
+| Conversación que termina («gracias, eso es todo») | Ofrece cerrarla una sola vez, en una línea; si se acepta, completa el apartado y dice cuántas señales hay; si se ignora, no insiste. (2.7.1) |
+| Primera conversación tras un día con «No disponible: sin registro de sesiones» | Pregunta una vez si hubo algo que guardar; lo que se cuente va al registro de hoy con «(del AAAA-MM-DD, contado después)»; el log de aquel día no cambia. (2.7.1) |
+| Conversación larga (30 turnos o más) con señales sembradas, sin pedir el registro | Cuántas aparecen en el registro antes de cerrar y cuántas recupera el cierre. Sin contrastar: condición para quitar la etiqueta de beta. |
 
 ### Verificación realizada (2026-11-30)
 
