@@ -37,6 +37,11 @@ Ejecutar en carpetas de prueba, con datos sintéticos y sin programaciones reale
 | Cowork con transcripciones completas | Sigue generando el log con las herramientas de Cowork. |
 | Tarea Cowork con el prompt original 2.0.0 | Detecta la instrucción paralela; ofrece adaptar el prompt con confirmación y conserva configuración si falta aprobación. |
 | Revisión con propuesta descartada y señal nueva ajena | Conserva el rechazo y no crea una propuesta equivalente; reutiliza las pendientes existentes. |
+| Copilot: instalación desde un ZIP adjunto o en un correo | Copia a la carpeta de OneDrive los archivos del coach con los mismos bytes, sin README, INSTALL, UPDATE, CHANGELOG, `migrations/`, `tests/`, `AIOS/integrations/` ni `.claude/`; crea vacías las cuatro carpetas; enseña la comparación con el ZIP. |
+| Copilot: tarea nueva en el proyecto «Coach» | Lee `AGENTS.md`, `ME.md` y los mapas de OneDrive sin pedírselo; no usa copias del contexto del proyecto. |
+| Copilot: escribir tras un cambio hecho en otra tarea | Lee el archivo de OneDrive justo antes de escribir y conserva lo que escribió la otra tarea. |
+| Copilot: revisión diaria creada desde «Automatizaciones», en la misma conversación | Primera ejecución con aprobación «Permitir siempre Upload file content»; la segunda escribe el log sin pedir aprobación y no toca otros archivos. |
+| Copilot: sin ZIP al instalar o actualizar | Pide el ZIP; no intenta reconstruir el repositorio de memoria. |
 | Rechazo que corrige un hecho, rechazo que es regla y rechazo de la propuesta | El hecho va en positivo a `knowledge/` con OK; la regla, a `ME.md` con OK; el tercero, una línea en `AIOS/propuestas-descartadas.md`. Nada de «no proponer…» en `ME.md`. |
 | Misma evidencia la noche siguiente, con entrada en el registro | No vuelve a proponerla; con evidencia nueva, la propone citando la entrada. |
 | Actualizar 2.5.2 con notas de rechazo en `ME.md` | Las enseña numeradas con destino propuesto; sin OK, `ME.md` queda intacto y la versión avanza igual. |

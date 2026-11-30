@@ -178,6 +178,23 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(file=relative):
                 self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
 
+    def test_copilot_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.8.0.json").read_text())
+        directory = ROOT / "migrations/2.9.0/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_copilot_guide_keeps_memory_out_of_project_context(self):
+        guide = (ROOT / "AIOS/microsoft-copilot.md").read_text()
+        for expected in ("Contexto del proyecto", "Misma conversación", "Permitir siempre", "episodic/sesiones/AAAA-MM-DD.md", "ZIP"):
+            with self.subTest(expected=expected):
+                self.assertIn(expected, guide)
+        self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/mapa-contenido.md").read_text())
+        self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/entornos-locales.md").read_text())
+
     def test_adoption_skill_is_opt_in(self):
         skill = (SKILLS / "nivel-adopcion/SKILL.md").read_text()
         system = (ROOT / "AIOS/systems/learning-system.md").read_text()
