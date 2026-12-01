@@ -204,10 +204,24 @@ class PackageIntegrity(unittest.TestCase):
         self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/mapa-contenido.md").read_text())
         self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/entornos-locales.md").read_text())
 
-    def test_adoption_skill_is_opt_in(self):
+    def test_adoption_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.9.1.json").read_text())
+        directory = ROOT / "migrations/2.9.2/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_adoption_skill_is_on_by_default(self):
         skill = (SKILLS / "nivel-adopcion/SKILL.md").read_text()
         system = (ROOT / "AIOS/systems/learning-system.md").read_text()
-        self.assertIn("activo: sí", system)
+        self.assertIn("activo: no", system)
+        self.assertIn("activado de serie", skill.lower())
+        self.assertIn("desactiva el seguimiento de adopción", skill)
+        self.assertIn("avisado: sí", skill)
+        self.assertIn("Microsoft 365 Copilot", skill)
+        self.assertIn("No crees `episodic/adopcion/` en la migración", (ROOT / "migrations/2.9.2.md").read_text())
         self.assertIn("No crees `episodic/adopcion/`", (ROOT / "migrations/2.8.0.md").read_text())
         self.assertFalse((ROOT / "episodic/adopcion").exists())
         for reference in ("references/rubrica.md", "references/formatos.md"):

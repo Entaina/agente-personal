@@ -14,7 +14,9 @@ episodic/adopcion/
 
 ```markdown
 ---
-activo: sí
+activo: sí | no
+activado: de serie | usuario | entrenador
+avisado: sí | no
 desde: AAAA-MM-DD
 etapa: sin lectura | Curiosidad | Exploración | Experimentación | Integración
 etapa_desde: AAAA-MM-DD
