@@ -8,6 +8,19 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.9.1] - 2026-12-01
+
+En Microsoft 365 Copilot, «Editar instrucciones» ya no está en el menú «…» de dentro del proyecto: Microsoft lo movió al «…» del proyecto en la barra lateral. La guía y el README dicen dónde está ahora. En las demás apps no cambia nada. Cómo actualizar, en `migrations/2.9.1.md`.
+
+### Cambiado
+
+- `AIOS/microsoft-copilot.md` — en «Preparación», dónde se crea el proyecto y dónde se editan sus instrucciones.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — el mismo cambio en la instalación en Microsoft 365 Copilot.
+- Tests — original 2.9.0 de la migración y su comprobación.
+
 ## [2.9.0] - 2026-12-01
 
 El coach funciona en beta en Microsoft 365 Copilot, con Copilot Cowork, para quien trabaja en una empresa que solo permite Microsoft. Tu memoria vive en una carpeta de tu OneDrive, con los mismos archivos Markdown que en las demás apps, y el arranque en las instrucciones de un proyecto de Cowork. La revisión diaria es una automatización de Cowork que corre en la nube de Microsoft y solo escribe el log del día: lo que proponga para tus pendientes te lo enseña el coach en la siguiente tarea. Copilot no puede descargar nada de GitHub: el coach entra como un ZIP que adjuntas o que te llega por correo. Como Cowork no relee las tareas anteriores, el coach apunta lo importante en un registro de sesiones mientras trabajas, y cada vez que guarda algo Copilot te pide aprobación. Si ya usas el coach en otra app, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.9.0.md`.

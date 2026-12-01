@@ -187,6 +187,15 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(file=relative):
                 self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
 
+    def test_copilot_instructions_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.9.0.json").read_text())
+        directory = ROOT / "migrations/2.9.1/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
     def test_copilot_guide_keeps_memory_out_of_project_context(self):
         guide = (ROOT / "AIOS/microsoft-copilot.md").read_text()
         for expected in ("Contexto del proyecto", "Misma conversación", "Permitir siempre cargar archivos nuevos", "Para Pendientes", "episodic/sesiones/AAAA-MM-DD.md", "ZIP"):
