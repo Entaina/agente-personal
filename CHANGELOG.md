@@ -8,6 +8,26 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.9.0] - 2026-12-01
+
+El coach funciona en beta en Microsoft 365 Copilot, con Copilot Cowork, para quien trabaja en una empresa que solo permite Microsoft. Tu memoria vive en una carpeta de tu OneDrive, con los mismos archivos Markdown que en las demás apps, y el arranque en las instrucciones de un proyecto de Cowork. La revisión diaria es una automatización de Cowork que corre en la nube de Microsoft y solo escribe el log del día: lo que proponga para tus pendientes te lo enseña el coach en la siguiente tarea. Copilot no puede descargar nada de GitHub: el coach entra como un ZIP que adjuntas o que te llega por correo. Como Cowork no relee las tareas anteriores, el coach apunta lo importante en un registro de sesiones mientras trabajas, y cada vez que guarda algo Copilot te pide aprobación. Si ya usas el coach en otra app, no cambia nada: solo recibes la guía nueva. Cómo actualizar, en `migrations/2.9.0.md`.
+
+### Añadido
+
+- `AIOS/microsoft-copilot.md` — guía de Microsoft 365 Copilot: la carpeta de OneDrive, cómo se escribe (archivo entero, leído justo antes), las aprobaciones, la preparación del proyecto, la instalación desde el ZIP, el registro de sesiones, la revisión diaria como automatización que escribe solo el log del día (con «Permitir siempre cargar archivos nuevos» en su primera ejecución y los cambios de Pendientes en el log, para que el coach los pase a `ME.md` contigo), la actualización, la verificación y los límites.
+
+### Cambiado
+
+- `AIOS/entornos-locales.md` — Microsoft 365 Copilot en el alcance, con su fuente de conversaciones (el registro de sesiones) y su programación.
+- `AIOS/mapa-contenido.md` — entrada de la guía nueva; el registro de sesiones (`episodic/sesiones/`) y su excepción en las reglas de escritura, también para Copilot.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — instalación en Microsoft 365 Copilot, con su prompt, y la actualización desde un ZIP.
+- INSTALL — paso 3, memoria propia de la app y prueba para Microsoft 365 Copilot.
+- UPDATE — en Copilot, el repositorio es el ZIP de la versión nueva y cada archivo se escribe entero.
+- Tests — originales 2.8.0 de la migración y su comprobación; casos de comportamiento de Copilot.
+
 ## [2.8.0] - 2026-11-30
 
 Seguimiento de adopción, en beta y opcional. Si lo activas («activa el seguimiento de adopción»), la revisión diaria deja una nota de cómo trabajas con la IA: una ficha por día con lo que se observa en tus conversaciones con el coach y, cada pocas fichas, una revisión de tu etapa (Curiosidad, Exploración, Experimentación o Integración) leída por lo que haces, no por cuánto lo usas. No te pregunta nada ni añade propuestas. La nota vive en tu carpeta y solo sale si tú la envías: «prepara el informe de adopción» compone uno para tu entrenador, sin nada de lo que hablas. Está pensado para quien entrena con entaina. Al actualizar no se activa. Cómo actualizar, en `migrations/2.8.0.md`.

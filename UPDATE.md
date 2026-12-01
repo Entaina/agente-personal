@@ -6,6 +6,8 @@
 
 Si el coach vive en ChatGPT Work en la nube (beta), «esta carpeta» es su Espacio: cada archivo es una Página titulada con su ruta, y crear, sustituir o editar un archivo es hacerlo en su Página (ver `AIOS/chatgpt-work-web.md` en el repositorio). Las reglas son las mismas, con un matiz: las Páginas no conservan los espacios ni los saltos de línea exactos, así que al comparar una Página con un original compara el contenido e ignora esas diferencias. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se crea como Página.
 
+Si el coach vive en Microsoft 365 Copilot (beta), «esta carpeta» es su carpeta de OneDrive y el repositorio es el ZIP de la versión nueva que el usuario adjunta a la tarea o indica en un correo: Copilot no llega a GitHub, así que este archivo, el CHANGELOG y las migraciones se leen dentro de ese ZIP (ver `AIOS/microsoft-copilot.md` en el repositorio). Si no hay ZIP, pídeselo. Escribir un archivo es subirlo entero: léelo de OneDrive justo antes, aplica el cambio y súbelo. Las comparaciones con los originales son exactas, como en local. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se copia.
+
 El coach ya está instalado en esta carpeta: mapas, skills, sistemas, plantillas y el contenido del usuario ya existen. Tu trabajo es traerlo a la última versión del repositorio aplicando **solo los cambios que le falten**, sin tocar nada de lo que es del usuario. En cuatro pasos.
 
 ## 1. Averigua desde qué versión partes
