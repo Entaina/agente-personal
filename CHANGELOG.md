@@ -8,6 +8,23 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.9.2] - 2026-12-01
+
+El seguimiento de adopción (beta) viene activado: la revisión diaria deja la nota de cómo trabajas con la IA salvo que lo desactives. La primera vez te lo dice, y basta con «desactiva el seguimiento de adopción» para apagarlo; si ya lo habías apagado, sigue apagado. Generar la nota no es enviarla: se queda en tu carpeta y solo sale si la envías tú. En Microsoft 365 Copilot no cambia nada. Va como parche y no como versión menor por decisión de entaina, aunque cambia lo que hace el coach por defecto. Cómo actualizar, en `migrations/2.9.2.md`.
+
+### Cambiado
+
+- `AIOS/skills/nivel-adopcion/SKILL.md` — activado de serie, con un aviso único al usuario; desactivarlo manda sobre lo de serie; en Microsoft 365 Copilot, a petición.
+- `AIOS/skills/nivel-adopcion/references/formatos.md` — `estado.md` con `activo: sí | no`, `activado` y `avisado`.
+- `AIOS/systems/learning-system.md` — el paso de nivel-adopcion corre salvo `activo: no`.
+- `AIOS/mapa-contenido.md` — la entrada de `episodic/adopcion/` y su excepción en las reglas de escritura.
+- `AIOS/mapa-skills.md` — la entrada de `nivel-adopcion`.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — el seguimiento de adopción, activado de serie, en «El día a día» y en «Qué hay en la carpeta».
+- Tests — originales 2.9.1 de la migración y su comprobación; el seguimiento ya no es opcional de entrada; casos de comportamiento nuevos.
+
 ## [2.9.1] - 2026-12-01
 
 En Microsoft 365 Copilot, «Editar instrucciones» ya no está en el menú «…» de dentro del proyecto: Microsoft lo movió al «…» del proyecto en la barra lateral. La guía y el README dicen dónde está ahora. En las demás apps no cambia nada. Cómo actualizar, en `migrations/2.9.1.md`.
