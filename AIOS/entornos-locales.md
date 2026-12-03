@@ -10,10 +10,11 @@ Contrato de acceso a conversaciones y programación. El contenido canónico sigu
 - **Amazon Quick**: app de escritorio con la carpeta del coach conectada en Knowledge; sigue `AIOS/amazon-quick.md`. El arranque lo hace el agente Coach, y el historial y las rutinas son los de la app.
 - **Sin herramientas equivalentes**: explica la limitación. Puedes generar un registro parcial con la conversación actual y los archivos accesibles. No prometas leer otras sesiones ni programar tareas.
 - **ChatGPT Work en la nube (beta)**: Work en la web, el móvil o la app de escritorio sin carpeta local. La memoria vive en las Páginas de un Espacio y el arranque en las instrucciones de un Proyecto; sigue `AIOS/chatgpt-work-web.md`.
+- **Claude en la nube (beta)**: Cowork en claude.ai, la app o el móvil, o Claude Code en la nube sin repositorio, sin carpeta local. La memoria vive en un documento de Claude Docs, una pestaña por archivo, y el arranque en las instrucciones de un Proyecto (Cowork) o en el primer mensaje (Claude Code); sigue `AIOS/claude-nube.md`. No es el Cowork con carpeta local de arriba.
 - **Microsoft 365 Copilot: Cowork (beta)**: Copilot Cowork en la web o en la app Microsoft 365 Copilot, sin carpeta local. La memoria vive en una carpeta de OneDrive y el arranque en las instrucciones de un Proyecto de Cowork; sigue `AIOS/microsoft-copilot.md`. No es Claude Cowork.
 - El resto de modalidades web/cloud (incluida la versión web de Quick) y Antigravity quedan fuera de esta versión. No accedas a sus almacenes privados como alternativa.
 
-En ChatGPT Work en la nube no hay carpeta ni historial que resolver: sigue `AIOS/chatgpt-work-web.md`. En Microsoft 365 Copilot, la carpeta es la de OneDrive y tampoco hay historial que resolver: sigue `AIOS/microsoft-copilot.md`. Al abrir el coach en otra app, verifica la carpeta real y lee su archivo de arranque: `CLAUDE.md` en Cowork y Claude Code, `AGENTS.md` en GPT y, en Amazon Quick, `AGENTS.md` a través del agente Coach, porque la app no lo carga sola. Ambos contienen las mismas instrucciones completas; no requieren una redirección entre ellos. Antes de operar sobre otras conversaciones, resuelve el identificador de proyecto y host correspondiente a esa carpeta mediante los metadatos disponibles (`list_projects` en GPT). Una coincidencia de título no identifica un proyecto. No crees un proyecto nuevo automáticamente si no encuentras el existente.
+En ChatGPT Work en la nube no hay carpeta ni historial que resolver: sigue `AIOS/chatgpt-work-web.md`. En Claude en la nube, la carpeta es el documento de Claude Docs: sigue `AIOS/claude-nube.md`. En Microsoft 365 Copilot, la carpeta es la de OneDrive y tampoco hay historial que resolver: sigue `AIOS/microsoft-copilot.md`. Al abrir el coach en otra app, verifica la carpeta real y lee su archivo de arranque: `CLAUDE.md` en Cowork y Claude Code, `AGENTS.md` en GPT y, en Amazon Quick, `AGENTS.md` a través del agente Coach, porque la app no lo carga sola. Ambos contienen las mismas instrucciones completas; no requieren una redirección entre ellos. Antes de operar sobre otras conversaciones, resuelve el identificador de proyecto y host correspondiente a esa carpeta mediante los metadatos disponibles (`list_projects` en GPT). Una coincidencia de título no identifica un proyecto. No crees un proyecto nuevo automáticamente si no encuentras el existente.
 
 ## Zona horaria del usuario
 
@@ -43,6 +44,10 @@ Lee `AIOS/claude-code.md` y ejecuta el lector local con la fecha fijada por Lear
 ### ChatGPT Work en la nube (beta)
 
 No hay lectura fiable de conversaciones anteriores. La fuente es el registro de sesiones del día, la Página «episodic/sesiones/AAAA-MM-DD.md» que el coach escribe durante cada conversación, más la conversación en curso; los extractos de la memoria de ChatGPT no cuentan como evidencia. Cobertura **Parcial: registro de sesiones**. Detalle en `AIOS/chatgpt-work-web.md`.
+
+### Claude en la nube (beta)
+
+En Claude Code en la nube sí hay lectura: las sesiones del coach (título «Coach · …» o id anotado en el registro) se leen con `list_sessions` y `list_events`, y el registro de sesiones completa lo que falte; cobertura **Completa** si se leen todas las candidatas. En Cowork no hay lectura de tareas anteriores: la fuente es el registro de sesiones del día, la pestaña «episodic/sesiones/AAAA-MM-DD.md», más la conversación en curso; cobertura **Parcial: registro de sesiones**. Detalle en `AIOS/claude-nube.md`.
 
 ### Microsoft 365 Copilot (beta)
 
@@ -102,11 +107,15 @@ Una sola rutina, creada desde un chat con el agente Coach, ejecuta las dos fases
 
 Una sola tarea programada, creada desde un chat en modo Work dentro del Proyecto del coach y dedicado a ella, ejecuta las dos fases como en GPT local, leyendo y escribiendo Páginas del Espacio. Corre en la nube: no necesita el equipo encendido. Su prompt y sus condiciones están en `AIOS/chatgpt-work-web.md`. Si se archiva o borra el chat donde se creó, la tarea se pausa.
 
+### Claude en la nube (beta): una revisión conjunta en una tarea programada
+
+Una sola tarea programada de Claude, en la nube y sin repositorio, ejecuta las dos fases como en GPT local, leyendo y escribiendo pestañas del documento de Claude Docs. En Cowork se crea en «Programadas» con el Proyecto del coach y el modo de aprobación Automático; en Claude Code en la nube, en la misma página de tareas programadas. No necesita el equipo encendido. Su prompt y sus condiciones están en `AIOS/claude-nube.md`.
+
 ### Microsoft 365 Copilot (beta): una revisión conjunta en una automatización de Cowork
 
 Una sola automatización de Copilot Cowork, creada desde «Automatizaciones» y no desde una tarea del Proyecto, ejecuta las dos fases como en GPT local, leyendo y escribiendo en la carpeta de OneDrive. Corre en la nube de Microsoft: no necesita el equipo encendido. Se ejecuta en la misma conversación y, en su primera ejecución, el usuario concede «Permitir siempre» a la subida de archivos; si no, espera su aprobación cada noche y se pausa tras cinco ejecuciones sin respuesta. Su prompt y sus condiciones están en `AIOS/microsoft-copilot.md`.
 
-No actives a la vez Cowork, Claude Code, GPT, Quick, ChatGPT Work en la nube y Microsoft 365 Copilot para revisar automáticamente la misma carpeta o memoria. Si el usuario cambia de app responsable, confirma y desactiva las tareas anteriores mediante su entorno antes de activar las nuevas. Si no puedes comprobar las del otro entorno, deja la activación pendiente. Cambiar de app para conversar no obliga a cambiar quién ejecuta la revisión nocturna.
+No actives a la vez Cowork, Claude Code, GPT, Quick, ChatGPT Work en la nube, Claude en la nube y Microsoft 365 Copilot para revisar automáticamente la misma carpeta o memoria. Si el usuario cambia de app responsable, confirma y desactiva las tareas anteriores mediante su entorno antes de activar las nuevas. Si no puedes comprobar las del otro entorno, deja la activación pendiente. Cambiar de app para conversar no obliga a cambiar quién ejecuta la revisión nocturna.
 
 ## Verificación
 

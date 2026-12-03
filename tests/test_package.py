@@ -204,7 +204,7 @@ class PackageIntegrity(unittest.TestCase):
         self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/mapa-contenido.md").read_text())
         self.assertIn("AIOS/microsoft-copilot.md", (ROOT / "AIOS/entornos-locales.md").read_text())
 
-    def test_adoption_migration_originals_are_pristine(self):
+    def test_adoption_default_migration_originals_are_pristine(self):
         baseline = json.loads((ROOT / "tests/baseline-2.9.1.json").read_text())
         directory = ROOT / "migrations/2.9.2/originals"
         actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
@@ -228,6 +228,34 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(reference=reference):
                 self.assertIn(reference, skill)
                 self.assertTrue((SKILLS / "nivel-adopcion" / reference).is_file())
+
+    def test_claude_cloud_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.9.2.json").read_text())
+        directory = ROOT / "migrations/2.10.0/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_claude_cloud_guide_is_wired(self):
+        guide = (ROOT / "AIOS/claude-nube.md").read_text()
+        for expected in ("Claude Docs", "birthName", "bloque de código `yaml`", "episodic/sesiones/AAAA-MM-DD.md", "list_events", "Coach · ", "Configurar manualmente", "Automático", "episodic/adopcion/", "da el enlace al usuario en cuanto exista"):
+            with self.subTest(expected=expected):
+                self.assertIn(expected, guide)
+        for relative in ("AIOS/mapa-contenido.md", "AIOS/entornos-locales.md", "INSTALL.md", "UPDATE.md", "README.md"):
+            with self.subTest(file=relative):
+                self.assertIn("claude-nube.md" if relative != "INSTALL.md" else "AIOS/claude-nube.md", (ROOT / relative).read_text())
+        self.assertIn("2.10.0 va después de 2.9.2", (ROOT / "UPDATE.md").read_text())
+
+    def test_cloud_reviews_let_adoption_write(self):
+        for relative in ("AIOS/chatgpt-work-web.md", "AIOS/claude-nube.md"):
+            with self.subTest(file=relative):
+                self.assertIn("si el seguimiento de adopción está activo", (ROOT / relative).read_text())
+
+    def test_test_names_are_unique(self):
+        names = re.findall(r"^    def (test_\w+)", (ROOT / "tests/test_package.py").read_text(), re.M)
+        self.assertEqual(len(names), len(set(names)))
 
     def test_previous_migrations_remain_unchanged(self):
         for relative, digest in BASELINE["historical_migrations"].items():

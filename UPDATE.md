@@ -6,6 +6,8 @@
 
 Si el coach vive en ChatGPT Work en la nube (beta), «esta carpeta» es su Espacio: cada archivo es una Página titulada con su ruta, y crear, sustituir o editar un archivo es hacerlo en su Página (ver `AIOS/chatgpt-work-web.md` en el repositorio). Las reglas son las mismas, con un matiz: las Páginas no conservan los espacios ni los saltos de línea exactos, así que al comparar una Página con un original compara el contenido e ignora esas diferencias. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se crea como Página.
 
+Si el coach vive en Claude en la nube (beta), «esta carpeta» es su documento de Claude Docs: cada archivo es una pestaña cuyo nombre es su ruta, y crear, sustituir o editar un archivo es hacerlo en su pestaña (ver `AIOS/claude-nube.md` en el repositorio). El enlace del documento está en las instrucciones del Proyecto o en la primera línea de «ME.md»; si no lo tienes, pídeselo al usuario. Las reglas son las mismas, con dos matices: las pestañas no conservan el texto literal ni el frontmatter (va como bloque `yaml`), así que al comparar una pestaña con un original compara el contenido e ignora esas diferencias; y lee cada pestaña justo antes de escribirla. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se crea como pestaña.
+
 Si el coach vive en Microsoft 365 Copilot (beta), «esta carpeta» es su carpeta de OneDrive y el repositorio es el ZIP de la versión nueva que el usuario adjunta a la tarea o indica en un correo: Copilot no llega a GitHub, así que este archivo, el CHANGELOG y las migraciones se leen dentro de ese ZIP (ver `AIOS/microsoft-copilot.md` en el repositorio). Si no hay ZIP, pídeselo. Escribir un archivo es subirlo entero: léelo de OneDrive justo antes, aplica el cambio y súbelo. Las comparaciones con los originales son exactas, como en local. Lo que una migración añada en `AIOS/integrations/` o `.claude/` no se copia.
 
 El coach ya está instalado en esta carpeta: mapas, skills, sistemas, plantillas y el contenido del usuario ya existen. Tu trabajo es traerlo a la última versión del repositorio aplicando **solo los cambios que le falten**, sin tocar nada de lo que es del usuario. En cuatro pasos.
@@ -18,7 +20,7 @@ El coach ya está instalado en esta carpeta: mapas, skills, sistemas, plantillas
 ## 2. Lee el CHANGELOG del repositorio
 
 - Lee `CHANGELOG.md` del repositorio `https://github.com/Entaina/agente-personal` (el del repo, no una copia local si la hubiera).
-- Quédate con las versiones **posteriores** a la instalada, en orden ascendente. Son las pendientes.
+- Quédate con las versiones **posteriores** a la instalada, en orden ascendente. Son las pendientes. Compara las versiones número a número, no como texto: 2.10.0 va después de 2.9.2.
 - Si no hay ninguna pendiente, dilo — "Ya estás en la última versión (X)" — y termina aquí.
 
 ## 3. Enséñame qué vas a aplicar y espera mi OK
