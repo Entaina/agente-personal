@@ -14,19 +14,19 @@ Si trabajas con ChatGPT, **instálalo en Codex** y no en el modo Work: es donde 
 
 | Plataforma | Estado | Arranca solo | Aprende de tus conversaciones | Revisión diaria sin el ordenador | Desde el móvil | Memoria en archivos Markdown | Mapa de tus documentos (pOKM) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Claude Code** (en tu ordenador) | ✅ Recomendado | ✅ | ✅ Las sesiones de la carpeta | ❌ App abierta y equipo despierto | ⚠️ Con el ordenador encendido (Remote Control); sin probar con el coach | ✅ | ✅ |
-| **Codex** (app de escritorio de ChatGPT) | ✅ Recomendado | ✅ | ✅ | ❌ App abierta y equipo despierto | ❌ | ✅ | ✅ |
-| **ChatGPT Work** (app de escritorio, con carpeta) | ⚠️ Mejor Codex | ✅ | ⚠️ Sin probar a fondo | ❌ App abierta y equipo despierto | ❌ | ✅ | ✅ |
-| **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ⚠️ Con el ordenador encendido; sin probar con el coach | ✅ | ✅ |
+| **Claude Code** (en tu ordenador) | ✅ Recomendado | ✅ | ✅ Las sesiones de la carpeta | ❌ App abierta y equipo despierto | ✅ Con el ordenador encendido (Remote Control) | ✅ | ✅ |
+| **Codex** (app de escritorio de ChatGPT) | ✅ Recomendado | ✅ | ✅ | ❌ App abierta y equipo despierto | ✅ Con el ordenador encendido | ✅ | ✅ |
+| **ChatGPT Work** (app de escritorio, con carpeta) | ⚠️ Mejor Codex | ✅ | ⚠️ Sin probar a fondo | ❌ App abierta y equipo despierto | ⚠️ Sin probar | ✅ | ✅ |
+| **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ❌ | ✅ | ✅ |
 | **Amazon Quick** (app de escritorio) | ⚠️ | ⚠️ Con el agente Coach como predeterminado | ⚠️ Parcial | ❌ Equipo encendido y app abierta | ❌ | ✅ | ⚠️ Beta |
-| **ChatGPT Work en la nube** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ | ⚠️ Sin probar | ⚠️ Páginas de un Espacio | ❌ |
-| **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ⚠️ Sin probar una noche real | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
-| **Claude en la nube: Claude Code** | 🧪 Beta | ⚠️ Hay que pegar el texto de arranque | ⚠️ Las sesiones del coach (parcial en la prueba) | ⚠️ Sin probar una noche real | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
-| **Microsoft 365 Copilot** (Copilot Cowork) | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ Tras aprobarla una vez | ⚠️ Sin probar | ✅ En OneDrive | ❌ |
+| **ChatGPT Work en la nube** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ⚠️ Probada como ejecución única; falta una noche real | ⚠️ Sin probar | ⚠️ Páginas de un Espacio | ❌ |
+| **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ⚠️ Probada a mano en la nube; falta una noche real | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
+| **Claude en la nube: Claude Code** | 🧪 Beta | ⚠️ Hay que pegar el texto de arranque | ⚠️ Las sesiones del coach (parcial en la prueba) | ⚠️ Sin probar como tarea programada | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
+| **Microsoft 365 Copilot** (Copilot Cowork) | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ Una noche probada, tras aprobarla una vez | ⚠️ Sin probar | ✅ En OneDrive | ❌ |
 
 - **Aprende de tus conversaciones**: la revisión diaria lee lo que hablasteis. Donde dice «lo que el coach apunta», lee el registro de sesiones que el coach escribe mientras habláis: lo importante queda, pero se le puede escapar algo.
 - **Memoria en archivos Markdown**: tu memoria son archivos normales que puedes copiar o llevarte a otra app. Las Páginas de ChatGPT y las pestañas de Claude Docs guardan lo mismo, pero hay que exportarlas.
-- En Microsoft 365 Copilot, cada vez que el coach guarda algo, Copilot te pide aprobación.
+- En Microsoft 365 Copilot, cada vez que el coach guarda algo, Copilot te pide aprobación, y sustituir un archivo que ya existe a veces no se guarda (el coach lo comprueba y lo dice).
 - Si dudas: en tu ordenador, Claude Code o Codex; desde el móvil o sin ordenador, la beta de tu plataforma.
 
 ## Instalación
