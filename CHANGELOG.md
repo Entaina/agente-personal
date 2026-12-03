@@ -24,7 +24,7 @@ El coach funciona en beta en Claude en la nube, desde claude.ai, la app de Claud
 
 ### Repo (no se aplica a tu carpeta)
 
-- README — instalación en Claude en la nube, con su prompt; Cowork con carpeta local sigue sin recomendarse.
+- README — instalación en Claude en la nube, con su prompt; tabla comparativa de lo que ofrece cada plataforma; Cowork con carpeta local sigue sin recomendarse.
 - INSTALL — paso 3, memoria propia de la app, prueba y pOKM para Claude en la nube.
 - UPDATE — en Claude en la nube, la carpeta es el documento y cada archivo, una pestaña.
 - Tests — originales 2.9.2 de la migración y su comprobación; la prueba de los originales de 2.8.0, que otra con el mismo nombre dejaba sin ejecutar; casos de comportamiento de Claude en la nube.
