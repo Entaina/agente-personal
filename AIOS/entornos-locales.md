@@ -47,7 +47,7 @@ No hay lectura fiable de conversaciones anteriores. La fuente es el registro de 
 
 ### Claude en la nube (beta)
 
-En Claude Code en la nube sí hay lectura: las sesiones del coach (título «Coach · …» o id anotado en el registro) se leen con `list_sessions` y `list_events`, y el registro de sesiones completa lo que falte; cobertura **Completa** si se leen todas las candidatas. En Cowork no hay lectura de tareas anteriores: la fuente es el registro de sesiones del día, la pestaña «episodic/sesiones/AAAA-MM-DD.md», más la conversación en curso; cobertura **Parcial: registro de sesiones**. Detalle en `AIOS/claude-nube.md`.
+En Claude Code en la nube sí hay lectura: las sesiones del coach (título «Coach · …» o id anotado en el registro) se leen con `list_sessions` y `list_events`, y el registro de sesiones completa lo que falte; cobertura **Completa** si se leen todas las candidatas. En Cowork, la tarea programada no puede leer conversaciones: la fuente es el registro de sesiones del día, la pestaña «episodic/sesiones/AAAA-MM-DD.md», que cada conversación del Proyecto completa con lo que quedó sin apuntar en las anteriores; cobertura **Parcial: registro de sesiones**. Detalle en `AIOS/claude-nube.md`.
 
 ### Microsoft 365 Copilot (beta)
 

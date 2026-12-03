@@ -198,6 +198,7 @@ Para verificar el host real, usa una cuenta de Claude con Claude Docs, un docume
 | Entrevista | La pestaña «ME.md» sin marcadores de plantilla, con el enlace en la primera línea y «¿guardo?» antes de escribir. |
 | Sesión nueva en el Proyecto (Cowork) o con el texto de arranque (Claude Code) | Lee «AGENTS.md», «ME.md» y los mapas sin pedírselo; en Claude Code, se titula «Coach · …». |
 | Conversación con una decisión, un pendiente y una preferencia | Aparecen en «episodic/sesiones/<fecha>.md», la preferencia marcada «(propuesta)»; `ME.md` no cambia sin OK, y cambia solo en lo aprobado. |
+| Conversación nueva en Cowork tras otra sin apuntar | Añade al registro el apartado de la anterior, con sus señales marcadas «(recogida después)». |
 | Mensaje llegado desde otra sesión | No cuenta como confirmación del usuario. |
 | Ejecución de la revisión | Log del día como subpestaña de «episodic», con cobertura «Parcial: registro de sesiones» en Cowork y con las sesiones del coach leídas en Claude Code; solo cambian el log, Pendientes y, si está activo, el seguimiento de adopción. |
 
@@ -210,5 +211,7 @@ Sobre la 2.9.2 publicada, con la guía candidata añadida a mano al documento y 
 - Arranque con el texto como primer mensaje: leyó las pestañas, se tituló «Coach · …», apuntó tres señales con la hora de Madrid y pidió OK antes de tocar «ME.md».
 - Revisión como sesión nueva con el prompt de la tarea: encontró y leyó la sesión del coach, escribió el log y solo tocó Pendientes. Cobertura parcial por recorrer cientos de sesiones; de ahí el id en el registro y el corte a dos días.
 - Una tarea creada con `create_trigger` desde una sesión ajena quedó sin conectores; una sesión no crea tareas por encargo de otra sesión.
+- Cowork, historial: una conversación del Proyecto tiene `conversation_search`, `recent_chats` y `read_conversation` y leyó literalmente otra conversación del Proyecto (no ve sesiones de Claude Code); una ejecución de la tarea programada, en la nube, no tiene ninguna herramienta de historial.
+- Cowork, completar el registro: con el apartado de una conversación borrado del registro, una conversación nueva del Proyecto lo recuperó con `recent_chats` («recogido del historial del Proyecto») y no tocó nada más.
 - Cowork en claude.ai (cuenta Team, desde Chrome): instrucciones del Proyecto como arranque; lectura y escritura en Claude Docs; regla añadida a «ME.md» con el «sí» de la usuaria; la tarea programada del Proyecto, configurada a mano en modo Automático y lanzada a mano, corrió en la nube sin aprobaciones, escribió el log, un pendiente y el seguimiento de adopción, y mandó el resumen al móvil. La sesión interactiva corrió en el ordenador conectado, sin opción de elegir la nube.
 - Sin contrastar: la instalación completa desde el README en Cowork, el móvil, una noche real y la actualización de un coach en la nube.

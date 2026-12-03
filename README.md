@@ -68,7 +68,7 @@ La copia lleva unos minutos y puede necesitar que le digas «sigue». Si ChatGPT
 
 ### Claude en la nube (beta)
 
-Para usar el coach desde claude.ai, la app de Claude o el móvil, sin carpeta en tu ordenador. Necesitas un plan de pago de Claude con Claude Docs activado (en Enterprise lo activa un propietario). Tu memoria vive en un documento de Claude Docs, con una pestaña por archivo del coach. Es una beta: en Cowork, el coach aprende de lo que apunta durante cada conversación, porque no puede releer las anteriores. Si trabajas siempre en el ordenador, es mejor Claude Code con una carpeta local.
+Para usar el coach desde claude.ai, la app de Claude o el móvil, sin carpeta en tu ordenador. Necesitas un plan de pago de Claude con Claude Docs activado (en Enterprise lo activa un propietario). Tu memoria vive en un documento de Claude Docs, con una pestaña por archivo del coach. Es una beta: en Cowork, la revisión diaria aprende de lo que el coach apunta durante cada conversación, porque la tarea programada no puede releerlas. Si trabajas siempre en el ordenador, es mejor Claude Code con una carpeta local.
 
 1. En claude.ai, «Proyectos» → «Nuevo proyecto», con el nombre «Coach» y el «Coordinador del proyecto» desactivado. No añadas contexto.
 2. Dentro del proyecto, abre una sesión nueva y pega este prompt:
