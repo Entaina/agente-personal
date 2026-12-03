@@ -14,10 +14,10 @@ Si trabajas con ChatGPT, **instálalo en Codex** y no en el modo Work: es donde 
 
 | Plataforma | Estado | Arranca solo | Aprende de tus conversaciones | Revisión diaria sin el ordenador | Desde el móvil | Memoria en archivos Markdown | Mapa de tus documentos (pOKM) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Claude Code** (en tu ordenador) | ✅ Recomendado | ✅ | ✅ Las sesiones de la carpeta | ❌ App abierta y equipo despierto | ❌ | ✅ | ✅ |
+| **Claude Code** (en tu ordenador) | ✅ Recomendado | ✅ | ✅ Las sesiones de la carpeta | ❌ App abierta y equipo despierto | ⚠️ Con el ordenador encendido (Remote Control); sin probar con el coach | ✅ | ✅ |
 | **Codex** (app de escritorio de ChatGPT) | ✅ Recomendado | ✅ | ✅ | ❌ App abierta y equipo despierto | ❌ | ✅ | ✅ |
 | **ChatGPT Work** (app de escritorio, con carpeta) | ⚠️ Mejor Codex | ✅ | ⚠️ Sin probar a fondo | ❌ App abierta y equipo despierto | ❌ | ✅ | ✅ |
-| **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ❌ | ✅ | ✅ |
+| **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ⚠️ Con el ordenador encendido; sin probar con el coach | ✅ | ✅ |
 | **Amazon Quick** (app de escritorio) | ⚠️ | ⚠️ Con el agente Coach como predeterminado | ⚠️ Parcial | ❌ Equipo encendido y app abierta | ❌ | ✅ | ⚠️ Beta |
 | **ChatGPT Work en la nube** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ | ⚠️ Sin probar | ⚠️ Páginas de un Espacio | ❌ |
 | **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ⚠️ Sin probar una noche real | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
