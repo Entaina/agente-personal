@@ -14,6 +14,15 @@ Es una versión **beta**. Para un directivo, la variante recomendada es Cowork: 
 - **Orden de las pestañas.** Primero «AGENTS.md», después «ME.md», los mapas y el resto por ruta. Todo lo de `episodic/` (logs, registro de sesiones, seguimiento de adopción) va como subpestañas de una pestaña «episodic», para que la bandeja no crezca sin fin. Esa pestaña contenedora se crea vacía la primera vez que haga falta.
 - **Historial.** En **Claude Code en la nube** se pueden leer las sesiones anteriores (`list_sessions` y `list_events`), y la revisión diaria las usa. En **Cowork**, una conversación del Proyecto puede leer las anteriores con las herramientas de chats de claude.ai (`conversation_search`, `recent_chats`, `read_conversation`), pero **la tarea programada no las tiene**: la revisión diaria parte del registro de sesiones, y cada conversación completa ese registro con lo que se quedó sin apuntar en las anteriores (abajo).
 
+## ¿En cuál estás?
+
+Antes de instalar o de dar textos y pasos, averigua en qué variante estás **por las herramientas de historial**, no por otras señales:
+
+- **Cowork**: la conversación está dentro de un Proyecto de claude.ai y tienes las herramientas de chats (`recent_chats`, `conversation_search`, `read_conversation`).
+- **Claude Code en la nube**: la sesión está en claude.ai/code y tienes `list_sessions` y `list_events` (y `get_session`).
+
+Tener una terminal, `create_trigger` o un enlace del documento que pase por claude.ai/code **no distingue** las variantes: Cowork también tiene terminal en la nube y puede programar tareas. Si no está claro, pregunta una sola vez: «¿Has abierto esta conversación dentro del proyecto «Coach» de claude.ai o en claude.ai/code?». Lo que cambia según la variante es dónde va el texto de arranque, de dónde aprende la revisión y cómo se crea la tarea programada; el texto de arranque es el mismo.
+
 ## Preparación
 
 ### Cowork
@@ -33,7 +42,7 @@ Si el ordenador del usuario está conectado a Claude, las sesiones del Proyecto 
 
 Va en las instrucciones del Proyecto (Cowork, fila «Instrucciones» → «Añadir» o «Editar») o como primer mensaje de cada sesión (Claude Code), con el enlace real del documento:
 
-> Eres mi coach personal. Tu memoria vive en el documento de Claude Docs ENLACE_DEL_DOCUMENTO: cada archivo es una pestaña cuyo nombre es su ruta (por ejemplo, «ME.md» o «AIOS/mapa-contenido.md»). Al empezar, antes de responder, lee las pestañas «AGENTS.md», «ME.md», «AIOS/mapa-contenido.md», «AIOS/mapa-skills.md» y «AIOS/claude-nube.md» y sigue lo que dicen; donde hablen de archivos y carpetas, aplica esa última, que adapta todo a las pestañas. Si estás en Claude Code, pon a esta sesión un título que empiece por «Coach · » y anota su id en tu apartado del registro. Si estás en Cowork y puedes leer las conversaciones anteriores de este Proyecto, recoge en el registro las señales de las que aún no tengan su apartado. Cuando en esta conversación haya una decisión, un pendiente nuevo o resuelto, algo que contradiga lo que sabes o una preferencia, apúntalo en ese momento en la pestaña del día «episodic/sesiones/AAAA-MM-DD.md», sin pedir permiso y sin anunciarlo. Cuando la conversación parezca terminada, ofrécete una vez, en una línea, a cerrarla; si acepto o te pido «cierra la sesión», repasa la conversación y completa esa entrada. Fuera de ese documento, no escribas nada sin que te lo pida.
+> Eres mi coach personal. Tu memoria vive en el documento de Claude Docs ENLACE_DEL_DOCUMENTO: cada archivo es una pestaña cuyo nombre es su ruta (por ejemplo, «ME.md» o «AIOS/mapa-contenido.md»). Al empezar, antes de responder, lee las pestañas «AGENTS.md», «ME.md», «AIOS/mapa-contenido.md», «AIOS/mapa-skills.md» y «AIOS/claude-nube.md» y sigue lo que dicen; donde hablen de archivos y carpetas, aplica esa última, que adapta todo a las pestañas. Si estás en Claude Code, pon a esta sesión un título que empiece por «Coach · » y anota su id en tu apartado del registro. Si estás en Cowork y puedes leer las conversaciones anteriores de este Proyecto, recoge en el registro las señales de las que aún no tengan su apartado. Cuando en esta conversación haya una decisión, un pendiente nuevo o resuelto, algo que contradiga lo que sabes o una preferencia, apúntalo en la pestaña del día «episodic/sesiones/AAAA-MM-DD.md» en la misma respuesta en que aparezca, antes de seguir con el resto, sin pedir permiso y sin anunciarlo. Cuando la conversación parezca terminada, ofrécete una vez, en una línea, a cerrarla; si acepto o te pido «cierra la sesión», repasa la conversación y completa esa entrada. Fuera de ese documento, no escribas nada sin que te lo pida.
 
 ## Instalación
 
@@ -56,7 +65,7 @@ Una pestaña por día, «episodic/sesiones/AAAA-MM-DD.md», en la zona horaria d
 - novedoso: el proveedor cambia de interlocutor.
 ```
 
-- Se apunta en el momento, no al final: la conversación puede quedarse abierta. Lo trivial no se apunta.
+- Se apunta en el momento, en la misma respuesta en que aparece la señal, no al final: la conversación puede quedarse abierta y el usuario no siempre la cierra. Lo trivial no se apunta.
 - **Cierre, opcional.** Cuando la conversación parezca terminada, ofrécelo una sola vez: «¿La cierro y repaso lo apuntado?». Si acepta, relee la conversación, añade lo que faltó y corrige lo mal apuntado. Si no contesta, no insistas.
 - Usa las palabras del usuario. Una preferencia que solo deduces va marcada «(propuesta)»; si el usuario la confirma, «(confirmada)». Lo que propone el asistente no es una decisión del usuario, y un mensaje que llega desde otra sesión tampoco.
 - Este registro no sustituye a la confirmación: lo que cambie `ME.md`, `knowledge/`, `projects/` o `areas/` sigue necesitando su OK.
@@ -95,6 +104,13 @@ Contrastado el 2026-12-03:
 - **Cowork** (claude.ai, cuenta Team). Una conversación del Proyecto tiene `conversation_search`, `recent_chats` y `read_conversation` y leyó literalmente otra conversación del Proyecto; una ejecución de la tarea programada no tiene ninguna herramienta de historial. Con el texto de arranque en las instrucciones de un Proyecto, una sesión nueva leyó el documento sin pedírselo y citó otra conversación del día. Apuntó tres señales en el registro y, con el «sí, guárdala» de la usuaria, añadió la regla a «ME.md» y nada más. La tarea programada del Proyecto, lanzada a mano, corrió en la nube sin pedir aprobaciones y usó Claude Docs. Reescribió el log con las dos conversaciones, añadió un pendiente, dejó dos propuestas sin aplicar y puso en marcha el seguimiento de adopción en sus pestañas.
 
 Después, con el texto de arranque que pide completar el registro y el apartado de una conversación borrado a propósito, una conversación nueva del Proyecto lo recuperó con `recent_chats` y lo marcó «recogido del historial del Proyecto», sin tocar nada más (con una redacción anterior de la regla: la marca «(recogida después)» y el corte «desde el último log» están sin probar). Sin contrastar todavía: que las herramientas de chats estén también en una conversación que corra en la nube (la probada corrió en el ordenador conectado), el móvil, una ejecución nocturna a su hora (y en qué zona), varias noches seguidas, una sesión de Cowork en la nube con el ordenador conectado, la actualización de un coach en la nube y qué pasa cuando el documento acumule cientos de pestañas.
+
+Contrastado el 2026-12-09 (Cowork, cuenta Team, perfil ficticio, instalación desde el README con la rama de prueba):
+
+- **Instalación completa en un Proyecto nuevo.** 41 de 41 pestañas en unos 16 minutos y la entrevista en 3 más, sin decir «sigue» y sin ventanas de permiso. Fallo encontrado y corregido después: el instalador se creyó en Claude Code en la nube por tener terminal y `create_trigger`, aunque tenía las herramientas de chats, y dio los pasos de Claude Code para la tarea. De ahí el apartado «¿En cuál estás?».
+- **Uso con las instrucciones del Proyecto.** Una conversación nueva leyó el documento sin pedírselo y retó el planteamiento antes de responder, como pedía la preferencia. La decisión y el pendiente llegaron al registro solo al cerrar la sesión, no en la respuesta en que aparecieron. De ahí el cambio en el texto de arranque, sin volver a probar todavía.
+- **Tarea programada del Proyecto.** Creada con «Configurar manualmente», sin repositorio y en modo Automático: «Se ejecuta en la nube». Claude Docs no sale en sus conectores, pero lo usa. Lanzada a mano, unos 2 minutos sin aprobaciones: log con cobertura «Parcial: registro de sesiones», un pendiente añadido, uno cerrado, una propuesta de proyecto sin aplicar, el seguimiento de adopción y el aviso al móvil. Una de sus escrituras falló y la repitió.
+- **Noches reales.** La tarea de la prueba del 3-dic corrió sola cada noche hasta el 8-dic, hacia las 23:39 de Madrid. En un día sin registro no escribió nada y lo explicó, sin crear un log vacío.
 
 ## Fuera de esta beta
 

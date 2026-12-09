@@ -14,7 +14,7 @@ El coach funciona en beta en Claude en la nube, desde claude.ai, la app de Claud
 
 ### Añadido
 
-- `AIOS/claude-nube.md` — guía de Claude en la nube: el documento de Claude Docs con una pestaña por archivo y el frontmatter como bloque `yaml`, la preparación del proyecto, el texto de arranque, la instalación, el registro de sesiones, cómo se leen las conversaciones del día en cada variante y cómo se completa el registro en Cowork, la revisión diaria como tarea programada, la verificación y los límites.
+- `AIOS/claude-nube.md` — guía de Claude en la nube: el documento de Claude Docs con una pestaña por archivo y el frontmatter como bloque `yaml`, cómo saber en qué variante estás (por las herramientas de historial, no por la terminal), la preparación del proyecto, el texto de arranque (que pide apuntar cada señal en la misma respuesta en que aparece), la instalación, el registro de sesiones, cómo se leen las conversaciones del día en cada variante y cómo se completa el registro en Cowork, la revisión diaria como tarea programada, la verificación y los límites.
 
 ### Cambiado
 

@@ -20,7 +20,7 @@ Si trabajas con ChatGPT, **instálalo en Codex** y no en el modo Work: es donde 
 | **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ❌ | ✅ | ✅ |
 | **Amazon Quick** (app de escritorio) | ⚠️ | ⚠️ Con el agente Coach como predeterminado | ⚠️ Parcial | ❌ Equipo encendido y app abierta | ❌ | ✅ | ⚠️ Beta |
 | **ChatGPT Work en la nube** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ⚠️ Probada como ejecución única; falta una noche real | ⚠️ Sin probar | ⚠️ Páginas de un Espacio | ❌ |
-| **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ⚠️ Probada a mano en la nube; falta una noche real | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
+| **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ✅ Varias noches probadas | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
 | **Claude en la nube: Claude Code** | 🧪 Beta | ⚠️ Hay que pegar el texto de arranque | ⚠️ Las sesiones del coach (parcial en la prueba) | ⚠️ Sin probar como tarea programada | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
 | **Microsoft 365 Copilot** (Copilot Cowork) | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ Una noche probada, tras aprobarla una vez | ⚠️ Sin probar | ✅ En OneDrive | ❌ |
 
