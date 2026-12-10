@@ -1,12 +1,33 @@
-# Tu asistente personal en Cowork, Claude Code, GPT local, Amazon Quick, ChatGPT Work en la nube o Microsoft 365 Copilot
+# Tu asistente personal en Cowork, Claude Code, GPT local, Amazon Quick, ChatGPT Work en la nube, Claude en la nube o Microsoft 365 Copilot
 
 Un asistente cuya memoria vive en archivos Markdown: el agente es reemplazable; tu contexto es tuyo.
 
-Compatible con Claude Cowork, Claude Code, ChatGPT Work / Codex en la app de escritorio y la app de escritorio de Amazon Quick, trabajando sobre una carpeta local. El acceso al historial y la automatización dependen de las herramientas que exponga tu app; el instalador comprueba esas capacidades. **En beta**, ChatGPT Work en la nube (web y móvil), con la memoria en las Páginas de un Espacio de ChatGPT: ver [más abajo](#chatgpt-work-en-la-nube-beta). También **en beta**, Microsoft 365 Copilot (Copilot Cowork), con la memoria en una carpeta de OneDrive, para quien solo puede usar Microsoft en su empresa: ver [más abajo](#microsoft-365-copilot-beta). Antigravity y el resto de modalidades web/cloud, incluida la versión web de Quick, quedan pendientes.
+Compatible con Claude Cowork, Claude Code, ChatGPT Work / Codex en la app de escritorio y la app de escritorio de Amazon Quick, trabajando sobre una carpeta local. El acceso al historial y la automatización dependen de las herramientas que exponga tu app; el instalador comprueba esas capacidades. **En beta**, ChatGPT Work en la nube (web y móvil), con la memoria en las Páginas de un Espacio de ChatGPT: ver [más abajo](#chatgpt-work-en-la-nube-beta). También **en beta**, Claude en la nube (Cowork en claude.ai, la app o el móvil, o Claude Code en la nube), con la memoria en un documento de Claude Docs: ver [más abajo](#claude-en-la-nube-beta). Y **en beta**, Microsoft 365 Copilot (Copilot Cowork), con la memoria en una carpeta de OneDrive, para quien solo puede usar Microsoft en su empresa: ver [más abajo](#microsoft-365-copilot-beta). Antigravity y el resto de modalidades web/cloud, incluida la versión web de Quick, quedan pendientes.
 
-**Ahora mismo no recomendamos instalarlo en Claude Cowork**: tiene problemas para leer las sesiones anteriores, que es de donde aprende la revisión diaria. Si trabajas con Claude, usa Claude Code. Las instalaciones que ya tienes en Cowork siguen funcionando.
+**Ahora mismo no recomendamos instalarlo en Claude Cowork con una carpeta local**: tiene problemas para leer las sesiones anteriores, que es de donde aprende la revisión diaria. Si trabajas con Claude en tu ordenador, usa Claude Code; si quieres usarlo desde el navegador o el móvil, la beta de Claude en la nube. Las instalaciones que ya tienes en Cowork siguen funcionando.
 
 Si trabajas con ChatGPT, **instálalo en Codex** y no en el modo Work: es donde hemos probado el recorrido completo, incluidas la lectura de conversaciones anteriores y la revisión diaria programada. Si empiezas en Work, el instalador te propondrá pasarte a Codex; puedes seguir en Work si lo prefieres.
+
+## Qué ofrece cada plataforma
+
+✅ funciona y está probado · ⚠️ con limitaciones o sin probar del todo · ❌ no disponible
+
+| Plataforma | Estado | Arranca solo | Aprende de tus conversaciones | Revisión diaria sin el ordenador | Desde el móvil | Memoria en archivos Markdown | Mapa de tus documentos (pOKM) |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Claude Code** (en tu ordenador) | ✅ Recomendado | ✅ | ✅ Las sesiones de la carpeta | ❌ App abierta y equipo despierto | ✅ Con el ordenador encendido (Remote Control) | ✅ | ✅ |
+| **Codex** (app de escritorio de ChatGPT) | ✅ Recomendado | ✅ | ✅ | ❌ App abierta y equipo despierto | ✅ Con el ordenador encendido | ✅ | ✅ |
+| **ChatGPT Work** (app de escritorio, con carpeta) | ⚠️ Mejor Codex | ✅ | ⚠️ Sin probar a fondo | ❌ App abierta y equipo despierto | ⚠️ Sin probar | ✅ | ✅ |
+| **Claude Cowork** (con carpeta en tu ordenador) | ⚠️ No recomendado | ✅ | ⚠️ Falla al leer sesiones anteriores | ❌ Necesita el equipo | ❌ | ✅ | ✅ |
+| **Amazon Quick** (app de escritorio) | ⚠️ | ⚠️ Con el agente Coach como predeterminado | ⚠️ Parcial | ❌ Equipo encendido y app abierta | ❌ | ✅ | ⚠️ Beta |
+| **ChatGPT Work en la nube** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ⚠️ Probada como ejecución única; falta una noche real | ⚠️ Sin probar | ⚠️ Páginas de un Espacio | ❌ |
+| **Claude en la nube: Cowork** | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Lo que apunta, completado con los chats del proyecto | ✅ Varias noches probadas | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
+| **Claude en la nube: Claude Code** | 🧪 Beta | ⚠️ Hay que pegar el texto de arranque | ⚠️ Las sesiones del coach (parcial en la prueba) | ⚠️ Sin probar como tarea programada | ⚠️ Sin probar | ⚠️ Pestañas de Claude Docs | ❌ |
+| **Microsoft 365 Copilot** (Copilot Cowork) | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ Una noche probada, tras aprobarla una vez | ⚠️ Sin probar | ✅ En OneDrive | ❌ |
+
+- **Aprende de tus conversaciones**: la revisión diaria lee lo que hablasteis. Donde dice «lo que el coach apunta», lee el registro de sesiones que el coach escribe mientras habláis: lo importante queda, pero se le puede escapar algo.
+- **Memoria en archivos Markdown**: tu memoria son archivos normales que puedes copiar o llevarte a otra app. Las Páginas de ChatGPT y las pestañas de Claude Docs guardan lo mismo, pero hay que exportarlas.
+- En Microsoft 365 Copilot, cada vez que el coach guarda algo, Copilot te pide aprobación, y sustituir un archivo que ya existe a veces no se guarda (el coach lo comprueba y lo dice).
+- Si dudas: en tu ordenador, Claude Code o Codex; desde el móvil o sin ordenador, la beta de tu plataforma.
 
 ## Instalación
 
@@ -35,7 +56,7 @@ Instala mi asistente personal en esta carpeta local permanente. Si estamos en Cl
 4. Responde tres bloques breves: quién eres (con tu ubicación, para fijar tu zona horaria), cómo llamar al asistente y cómo te gusta trabajar. Una pregunta cada vez; di «siguiente» si alguna no aplica. No necesitas definir objetivos.
 5. Comprueba tu primer log y responde a las propuestas, si las hay. Si faltan herramientas para automatizar, el instalador te indicará qué queda pendiente. En Amazon Quick, crea además el agente Coach con el texto que te dé el instalador (Customize → Agents → Create → From chat) y márcalo como predeterminado (menú «⋮» del agente → Make default) para que cada chat nuevo empiece con él: Quick no lee las instrucciones de la carpeta por sí solo.
 
-**Recomendado: apaga la memoria propia de la app.** Tu coach ya es tu memoria; si la app guarda otra por su cuenta, tu contexto queda repartido y una parte atada a esa app. Antes de apagarla, revisa qué recuerda y pásale al coach lo que valga. En Claude: Settings → Your Claude, «Manage» junto a «Your memory», y luego apaga «Generate memory from chats» («Reset memory» la borra; «Pause memory» la conserva sin usarla). En ChatGPT: Settings → Personalization → Memory, «Manage», y luego «Delete and turn off memory» (o apaga «Reference saved memories» y «Reference chat history»). En Claude Code y Codex hay además una memoria propia de la herramienta: el instalador te propondrá apagarla. En ChatGPT Work en la nube, de momento solo revísala: el proyecto del coach necesita la memoria predeterminada. En Microsoft 365 Copilot, el coach no la usa: revisa lo que recuerda y trae lo que valga. En cuentas de empresa puede controlarlo tu administrador.
+**Recomendado: apaga la memoria propia de la app.** Tu coach ya es tu memoria; si la app guarda otra por su cuenta, tu contexto queda repartido y una parte atada a esa app. Antes de apagarla, revisa qué recuerda y pásale al coach lo que valga. En Claude: Settings → Your Claude, «Manage» junto a «Your memory», y luego apaga «Generate memory from chats» («Reset memory» la borra; «Pause memory» la conserva sin usarla). En ChatGPT: Settings → Personalization → Memory, «Manage», y luego «Delete and turn off memory» (o apaga «Reference saved memories» y «Reference chat history»). En Claude Code y Codex hay además una memoria propia de la herramienta: el instalador te propondrá apagarla. En ChatGPT Work en la nube, de momento solo revísala: el proyecto del coach necesita la memoria predeterminada. En Claude en la nube, también solo revísala: apagarla no está probado allí. En Microsoft 365 Copilot, el coach no la usa: revisa lo que recuerda y trae lo que valga. En cuentas de empresa puede controlarlo tu administrador.
 
 Si la entrevista se interrumpe, pide «retoma mi instalación leyendo INSTALL.md del repositorio». No vuelvas a copiar la estructura sobre la carpeta existente.
 
@@ -65,6 +86,36 @@ Instala mi asistente personal en ChatGPT Work en la nube (beta), en mi Espacio �
 ```
 
 La copia lleva unos minutos y puede necesitar que le digas «sigue». Si ChatGPT te pide permiso para usar tu navegador, deniégalo: no hace falta. El resto es igual: la entrevista, la revisión diaria (una tarea programada que corre en la nube, sin el ordenador encendido) y las propuestas. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
+
+### Claude en la nube (beta)
+
+Para usar el coach desde claude.ai, la app de Claude o el móvil, sin carpeta en tu ordenador. Necesitas un plan de pago de Claude con Claude Docs activado (en Enterprise lo activa un propietario). Tu memoria vive en un documento de Claude Docs, con una pestaña por archivo del coach. Es una beta: en Cowork, la revisión diaria aprende de lo que el coach apunta durante cada conversación, porque la tarea programada no puede releerlas. Si trabajas siempre en el ordenador, es mejor Claude Code con una carpeta local.
+
+1. En claude.ai, «Proyectos» → «Nuevo proyecto», con el nombre «Coach» y el «Coordinador del proyecto» desactivado. No añadas contexto.
+2. Dentro del proyecto, abre una sesión nueva y pega este prompt:
+
+```
+Instala mi asistente personal en Claude en la nube (beta), con la memoria en
+un documento de Claude Docs:
+
+1. Lee AIOS/claude-nube.md del repositorio
+   https://github.com/Entaina/agente-personal y síguelo: cada archivo
+   del repositorio es una pestaña del documento «Coach» cuyo nombre es su
+   ruta. Dame el enlace del documento en cuanto lo crees.
+2. Copia toda la estructura como pestañas, con el contenido tal cual, sin
+   reescribirlo — excepto README.md, INSTALL.md, UPDATE.md, CHANGELOG.md,
+   las carpetas migrations/, tests/ y AIOS/integrations/ y cualquier
+   archivo de git, que no se copian. Si ya tengo un documento del coach,
+   te doy su enlace: crea solo las pestañas que falten.
+3. Verifica que están todas comparándolas con el árbol del repositorio,
+   y enséñame el resultado en una línea.
+4. Lee INSTALL.md en el repositorio (sin copiarlo) y ejecútalo: empieza
+   la entrevista de instalación y sigue sus pasos hasta el final.
+```
+
+Guarda el enlace del documento en cuanto te lo dé: Claude no busca documentos por nombre. La copia lleva unos 20 minutos y puede necesitar que le digas «sigue». Al final, el instalador te dará el texto para las instrucciones del proyecto (fila «Instrucciones» → «Añadir») y el de la revisión diaria, que se crea en «Programadas» → «Nueva tarea» → «Configurar manualmente», con el proyecto «Coach» y el modo de aprobación «Automático»: corre en la nube, sin el ordenador encendido. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
+
+También funciona en **Claude Code en la nube** (claude.ai/code o la pestaña Code de la app), en una sesión sin repositorio y con el mismo prompt. Allí la revisión puede leer tus conversaciones enteras, pero el texto de arranque hay que pegarlo al empezar cada sesión del coach.
 
 ### Microsoft 365 Copilot (beta)
 
@@ -106,7 +157,7 @@ Copilot te pedirá aprobación para crear carpetas y subir archivos: en el prime
 
 Cuando el repositorio incorpore mejoras (nuevas skills, sistemas afinados), pon tu coach al día sin perder nada tuyo:
 
-1. Abre tu carpeta del coach en la app local (la misma de siempre). En ChatGPT Work en la nube, abre un chat en modo Work dentro del proyecto «Coach»: la actualización trabaja sobre las Páginas del Espacio. En Microsoft 365 Copilot, abre una tarea en el proyecto «Coach» y adjunta el ZIP de la versión nueva (el mismo enlace de la instalación): Copilot no puede descargarlo.
+1. Abre tu carpeta del coach en la app local (la misma de siempre). En ChatGPT Work en la nube, abre un chat en modo Work dentro del proyecto «Coach»: la actualización trabaja sobre las Páginas del Espacio. En Claude en la nube, abre una sesión en el proyecto «Coach» (o una sesión del coach en Claude Code): la actualización trabaja sobre las pestañas del documento. En Microsoft 365 Copilot, abre una tarea en el proyecto «Coach» y adjunta el ZIP de la versión nueva (el mismo enlace de la instalación): Copilot no puede descargarlo.
 2. Copia y pega este prompt en el chat:
 
 ```
@@ -132,6 +183,7 @@ Actualiza mi coach con los últimos cambios del repositorio, sin tocar nada mío
 - `AIOS/entornos-locales.md` — adaptación del historial y las tareas a cada app local.
 - `AIOS/amazon-quick.md` — preparación de la carpeta, agente Coach, historial, rutina y límites en la app de escritorio de Amazon Quick.
 - `AIOS/chatgpt-work-web.md` — el coach en ChatGPT Work en la nube (beta): Páginas, instrucciones del proyecto, registro de sesiones y revisión programada.
+- `AIOS/claude-nube.md` — el coach en Claude en la nube (beta): documento de Claude Docs, instrucciones del proyecto, registro de sesiones y revisión programada.
 - `AIOS/microsoft-copilot.md` — el coach en Microsoft 365 Copilot (beta): carpeta de OneDrive, instrucciones del proyecto de Cowork, instalación desde un ZIP, registro de sesiones y revisión como automatización.
 - `AIOS/claude-code.md` — instalación de skills, registro de sesiones y revisión en Claude Code. Su adaptador local está en `AIOS/integrations/claude_code.py`; se ejecuta solo al activar Code.
 - `ME.md` — quién eres y cómo trabajar contigo. Lo rellena la entrevista; es tuyo.

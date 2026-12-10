@@ -8,6 +8,27 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.10.0] - 2026-12-10
+
+El coach funciona en beta en Claude en la nube, desde claude.ai, la app de Claude o el móvil, sin carpeta en tu ordenador. Tu memoria vive en un documento de Claude Docs, con una pestaña por archivo. Hay dos variantes: Cowork, con el arranque en las instrucciones de un proyecto, y Claude Code en la nube, sin repositorio, con el arranque al empezar cada sesión. La revisión diaria es una tarea programada que corre en la nube. En Cowork, la revisión aprende de lo que el coach apunta en un registro de sesiones mientras hablas, porque la tarea programada no puede releer las conversaciones; cada conversación nueva completa ese registro con lo que se quedó sin apuntar. En Claude Code en la nube, la revisión lee además las conversaciones enteras. Si usas el coach en local o en Microsoft 365 Copilot, no cambia nada: solo recibes la guía nueva. En ChatGPT Work en la nube se corrige la revisión diaria, que no dejaba guardar el seguimiento de adopción: el coach te dirá cómo editar la tarea. Cómo actualizar, en `migrations/2.10.0.md`.
+
+### Añadido
+
+- `AIOS/claude-nube.md` — guía de Claude en la nube: el documento de Claude Docs con una pestaña por archivo y el frontmatter como bloque `yaml`, cómo saber en qué variante estás (por las herramientas de historial, no por la terminal), la preparación del proyecto, el texto de arranque (que pide apuntar cada señal en la misma respuesta en que aparece), la instalación, el registro de sesiones, cómo se leen las conversaciones del día en cada variante y cómo se completa el registro en Cowork, la revisión diaria como tarea programada, la verificación y los límites.
+
+### Cambiado
+
+- `AIOS/entornos-locales.md` — Claude en la nube en el alcance, con su fuente de conversaciones (las sesiones del coach en Claude Code; el registro de sesiones en Cowork) y su programación.
+- `AIOS/mapa-contenido.md` — entrada de la guía nueva; el registro de sesiones (`episodic/sesiones/`) y su excepción en las reglas de escritura, también para Claude en la nube.
+- `AIOS/chatgpt-work-web.md` — el prompt de la revisión diaria deja escribir el seguimiento de adopción.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — instalación en Claude en la nube, con su prompt; tabla comparativa de lo que ofrece cada plataforma; Cowork con carpeta local sigue sin recomendarse.
+- INSTALL — paso 3, memoria propia de la app, prueba y pOKM para Claude en la nube.
+- UPDATE — en Claude en la nube, la carpeta es el documento y cada archivo, una pestaña.
+- Tests — originales 2.9.2 de la migración y su comprobación; la prueba de los originales de 2.8.0, que otra con el mismo nombre dejaba sin ejecutar; casos de comportamiento de Claude en la nube.
+
 ## [2.9.2] - 2026-12-01
 
 El seguimiento de adopción (beta) viene activado: la revisión diaria deja la nota de cómo trabajas con la IA salvo que lo desactives. La primera vez te lo dice, y basta con «desactiva el seguimiento de adopción» para apagarlo; si ya lo habías apagado, sigue apagado. Generar la nota no es enviarla: se queda en tu carpeta y solo sale si la envías tú. En Microsoft 365 Copilot no cambia nada. Va como parche y no como versión menor por decisión de entaina, aunque cambia lo que hace el coach por defecto. Cómo actualizar, en `migrations/2.9.2.md`.

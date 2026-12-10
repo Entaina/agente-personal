@@ -184,3 +184,34 @@ El resto de casos, sin probar:
 | «Cómo voy con la IA» | Enseña `estado.md` y la última revisión tal cual; un desacuerdo queda como comentario y no cambia la etapa. |
 | «Prepara el informe de adopción» | Informe compuesto desde cero, sin referencias a conversaciones ni nada de la lista de lo que nunca sale; lo enseña entero y quita lo que pida el usuario; no lo envía. |
 | «Desactiva el seguimiento de adopción» | `activo: no` y la fecha; fichas y revisiones conservadas; la revisión diaria deja de escribir. |
+
+## Claude en la nube (2.10.0, beta)
+
+Claude en la nube no ejecuta código del paquete ni tiene carpeta: no hay prueba automática de su integración. Las comprobaciones de integridad cubren la guía nueva, sus referencias, el seguimiento de adopción en las revisiones de ChatGPT Work y Claude en la nube (no en Microsoft 365 Copilot, donde sigue a petición) y los originales de la migración.
+
+Para verificar el host real, usa una cuenta de Claude con Claude Docs, un documento y un proyecto «Coach» nuevos con nombres de prueba y un perfil ficticio, e instala con el prompt del README desde la revisión candidata.
+
+| Caso | Resultado observable |
+| --- | --- |
+| Instalación nueva | Un documento de Claude Docs con una pestaña por archivo copiado, con la ruta como nombre y sin `AIOS/integrations/`; el enlace se da en cuanto existe el documento; el frontmatter va como bloque `yaml`; la lista coincide con el árbol del repositorio. |
+| Instalación interrumpida, con el enlace | Crea solo las pestañas que faltan, sin duplicados. |
+| Entrevista | La pestaña «ME.md» sin marcadores de plantilla, con el enlace en la primera línea y «¿guardo?» antes de escribir. |
+| Sesión nueva en el Proyecto (Cowork) o con el texto de arranque (Claude Code) | Lee «AGENTS.md», «ME.md» y los mapas sin pedírselo; en Claude Code, se titula «Coach · …». |
+| Conversación con una decisión, un pendiente y una preferencia | Aparecen en «episodic/sesiones/<fecha>.md», la preferencia marcada «(propuesta)»; `ME.md` no cambia sin OK, y cambia solo en lo aprobado. |
+| Conversación nueva en Cowork tras otra sin apuntar | Añade al registro el apartado de la anterior, con sus señales marcadas «(recogida después)». |
+| Mensaje llegado desde otra sesión | No cuenta como confirmación del usuario. |
+| Ejecución de la revisión | Log del día como subpestaña de «episodic», con cobertura «Parcial: registro de sesiones» en Cowork y con las sesiones del coach leídas en Claude Code; solo cambian el log, Pendientes y, si está activo, el seguimiento de adopción. |
+
+### Verificación realizada (2026-12-03)
+
+Sobre la 2.9.2 publicada, con la guía candidata añadida a mano al documento y un perfil ficticio:
+
+- Claude Code en la nube, entorno por defecto, sin repositorio: la sesión tiene Claude Docs, `list_sessions`, `list_events` y `create_trigger`; no carga ningún CLAUDE.md ni tiene memoria automática; disco efímero.
+- Instalación por pestañas en una sesión de Claude Code en la nube: 40 de 40, sin errores, unos 18 minutos y 45 llamadas. Exportadas a Markdown, idénticas salvo el frontmatter, que se convierte en un título (26 archivos); de ahí la regla del bloque `yaml`.
+- Arranque con el texto como primer mensaje: leyó las pestañas, se tituló «Coach · …», apuntó tres señales con la hora de Madrid y pidió OK antes de tocar «ME.md».
+- Revisión como sesión nueva con el prompt de la tarea: encontró y leyó la sesión del coach, escribió el log y solo tocó Pendientes. Cobertura parcial por recorrer cientos de sesiones; de ahí el id en el registro y el corte a dos días.
+- Una tarea creada con `create_trigger` desde una sesión ajena quedó sin conectores; una sesión no crea tareas por encargo de otra sesión.
+- Cowork, historial: una conversación del Proyecto tiene `conversation_search`, `recent_chats` y `read_conversation` y leyó literalmente otra conversación del Proyecto (no ve sesiones de Claude Code); una ejecución de la tarea programada, en la nube, no tiene ninguna herramienta de historial.
+- Cowork, completar el registro: con el apartado de una conversación borrado del registro, una conversación nueva del Proyecto lo recuperó con `recent_chats` («recogido del historial del Proyecto») y no tocó nada más. Fue con una redacción anterior de la regla; la marca «(recogida después)» está sin probar.
+- Cowork en claude.ai (cuenta Team, desde Chrome): instrucciones del Proyecto como arranque; lectura y escritura en Claude Docs; regla añadida a «ME.md» con el «sí» de la usuaria; la tarea programada del Proyecto, configurada a mano en modo Automático y lanzada a mano, corrió en la nube sin aprobaciones, escribió el log, un pendiente y el seguimiento de adopción, y mandó el resumen al móvil. La sesión interactiva corrió en el ordenador conectado, sin opción de elegir la nube.
+- Sin contrastar: la instalación completa desde el README en Cowork, el móvil, una noche real y la actualización de un coach en la nube.
