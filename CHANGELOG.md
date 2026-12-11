@@ -8,6 +8,20 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.10.1] - 2026-12-11
+
+En Cowork, el coach crea él mismo la revisión diaria desde una conversación del proyecto «Coach», cuando le das el OK, y te da el enlace de su ficha. Hasta ahora tenías que crearla tú a mano en «Programadas»: se probó el 11-dic que la tarea creada por el coach queda ligada al proyecto, corre en la nube sin pedir aprobaciones y usa Claude Docs. La vía manual sigue como respaldo. En Claude Code en la nube no cambia nada: la tarea la sigues creando tú. Si ya tienes la revisión creada, no hagas nada. Cómo actualizar, en `migrations/2.10.1.md`.
+
+### Cambiado
+
+- `AIOS/claude-nube.md` — en «Revisión diaria», Cowork: el coach crea la tarea con su herramienta de tareas programadas tras el OK del usuario en la misma conversación, con la vía manual como respaldo; Claude Code en la nube sigue creándola el usuario. En la verificación, la prueba del 11-dic.
+
+### Repo (no se aplica a tu carpeta)
+
+- README e INSTALL — en Cowork, el coach crea la revisión diaria y se lanza una vez con «Ejecutar ahora».
+- README — en «Claude en la nube (beta)», cómo sacar una copia del coach como carpeta: pedírselo al coach en una conversación del proyecto devuelve un ZIP con un `.md` por pestaña en su ruta, porque el «Exportar» de Claude Docs junta todas las pestañas en un solo archivo.
+- Tests — originales 2.10.0 de la migración y su comprobación.
+
 ## [2.10.0] - 2026-12-10
 
 El coach funciona en beta en Claude en la nube, desde claude.ai, la app de Claude o el móvil, sin carpeta en tu ordenador. Tu memoria vive en un documento de Claude Docs, con una pestaña por archivo. Hay dos variantes: Cowork, con el arranque en las instrucciones de un proyecto, y Claude Code en la nube, sin repositorio, con el arranque al empezar cada sesión. La revisión diaria es una tarea programada que corre en la nube. En Cowork, la revisión aprende de lo que el coach apunta en un registro de sesiones mientras hablas, porque la tarea programada no puede releer las conversaciones; cada conversación nueva completa ese registro con lo que se quedó sin apuntar. En Claude Code en la nube, la revisión lee además las conversaciones enteras. Si usas el coach en local o en Microsoft 365 Copilot, no cambia nada: solo recibes la guía nueva. En ChatGPT Work en la nube se corrige la revisión diaria, que no dejaba guardar el seguimiento de adopción: el coach te dirá cómo editar la tarea. Cómo actualizar, en `migrations/2.10.0.md`.

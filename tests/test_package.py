@@ -238,6 +238,22 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(file=relative):
                 self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
 
+    def test_cowork_task_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.10.0.json").read_text())
+        directory = ROOT / "migrations/2.10.1/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_cowork_coach_creates_the_review(self):
+        guide = (ROOT / "AIOS/claude-nube.md").read_text()
+        self.assertIn("**Cowork: créala tú**", guide)
+        self.assertIn("**Claude Code en la nube: no la crees tú**", guide)
+        self.assertIn("Configurar manualmente", guide)
+        self.assertIn("créala tú desde esta conversación del Proyecto", (ROOT / "INSTALL.md").read_text())
+
     def test_claude_cloud_guide_is_wired(self):
         guide = (ROOT / "AIOS/claude-nube.md").read_text()
         for expected in ("Claude Docs", "birthName", "bloque de código `yaml`", "episodic/sesiones/AAAA-MM-DD.md", "list_events", "Coach · ", "Configurar manualmente", "Automático", "episodic/adopcion/", "da el enlace al usuario en cuanto exista"):
