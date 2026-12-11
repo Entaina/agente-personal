@@ -73,7 +73,7 @@ Donde la memoria son pestañas o páginas con la ruta como nombre (Claude en la 
 2. Propón la estructura en una tabla: **lo que hay → dónde iría → por qué**. Una fila por proyecto, área o archivo que cambie, incluidas las altas (proyectos o áreas que el trabajo ya tiene y no tienen archivo), las fusiones, las subáreas, los cambios de `area:`, los archivos que pasan a carpeta y lo que pasa a `done` o `archived`. Debajo, la cartera resultante agrupada por área, con las subáreas sangradas y los proyectos sin área al final. Lo que no cambia no hace falta listarlo.
 3. Aplica el test PARA a cada fila y explica las dudas en lugar de decidirlas.
 4. No escribas nada hasta que el usuario elija. Puede aprobar todo, unas filas sí y otras no, o corregir. Aplica por partes, con cada creación desde su plantilla, y al final actualiza el mapa y comprueba que cada `area:` apunta a un área que existe.
-5. Mover o renombrar nunca borra contenido: el archivo que se mueve conserva entero lo que tenía.
+5. Mover o renombrar nunca borra contenido: el archivo que se mueve conserva entero lo que tenía. Muévelo con la herramienta del entorno; si no puedes mover, crea la copia, comprueba que es idéntica y pide permiso para retirar el original, sin dejar los dos como si fueran proyectos distintos. Al fusionar, el área absorbida no se borra: pasa a `archived` con una nota «Fusionada en <área> (fecha)», y sus proyectos apuntan al área que queda.
 6. Lo que el usuario rechace con una razón de fondo («Clientes es un área, no la partas») va a `AIOS/propuestas-descartadas.md`, para que la revisión diaria no lo vuelva a proponer.
 
 Tope: una reorganización propone como mucho una docena de cambios. Si hacen falta más, empieza por los que más ordenan y deja el resto para otra vuelta.
