@@ -25,7 +25,7 @@ Si trabajas con ChatGPT, **instálalo en Codex** y no en el modo Work: es donde 
 | **Microsoft 365 Copilot** (Copilot Cowork) | 🧪 Beta | ✅ Instrucciones del proyecto | ⚠️ Solo lo que el coach apunta | ✅ Una noche probada, tras aprobarla una vez | ⚠️ Sin probar | ✅ En OneDrive | ❌ |
 
 - **Aprende de tus conversaciones**: la revisión diaria lee lo que hablasteis. Donde dice «lo que el coach apunta», lee el registro de sesiones que el coach escribe mientras habláis: lo importante queda, pero se le puede escapar algo.
-- **Memoria en archivos Markdown**: tu memoria son archivos normales que puedes copiar o llevarte a otra app. Las Páginas de ChatGPT y las pestañas de Claude Docs guardan lo mismo, pero hay que exportarlas.
+- **Memoria en archivos Markdown**: tu memoria son archivos normales que puedes copiar o llevarte a otra app. Las Páginas de ChatGPT y las pestañas de Claude Docs guardan lo mismo, pero hay que exportarlas (en Claude en la nube, el coach te las da en un ZIP: ver [más abajo](#claude-en-la-nube-beta)).
 - En Microsoft 365 Copilot, cada vez que el coach guarda algo, Copilot te pide aprobación, y sustituir un archivo que ya existe a veces no se guarda (el coach lo comprueba y lo dice).
 - Si dudas: en tu ordenador, Claude Code o Codex; desde el móvil o sin ordenador, la beta de tu plataforma.
 
@@ -116,6 +116,20 @@ un documento de Claude Docs:
 Guarda el enlace del documento en cuanto te lo dé: Claude no busca documentos por nombre. La copia lleva unos 20 minutos y puede necesitar que le digas «sigue». Al final, el instalador te dará el texto para las instrucciones del proyecto (fila «Instrucciones» → «Añadir») y el de la revisión diaria, que se crea en «Programadas» → «Nueva tarea» → «Configurar manualmente», con el proyecto «Coach» y el modo de aprobación «Automático»: corre en la nube, sin el ordenador encendido. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
 
 También funciona en **Claude Code en la nube** (claude.ai/code o la pestaña Code de la app), en una sesión sin repositorio y con el mismo prompt. Allí la revisión puede leer tus conversaciones enteras, pero el texto de arranque hay que pegarlo al empezar cada sesión del coach.
+
+**Llevarte tu coach en una carpeta.** El «Exportar» de Claude Docs saca todas las pestañas en un solo archivo. Para tener la carpeta, con un archivo por pestaña, pídeselo al coach en una conversación nueva del proyecto «Coach»:
+
+```
+Exporta mi coach como carpeta: lee todas las pestañas de mi documento
+del coach y dame un archivo ZIP descargable con un archivo .md por
+pestaña, en su ruta (la pestaña «AIOS/mapa-skills.md» va a
+AIOS/mapa-skills.md). Si una pestaña empieza con un bloque de código
+yaml, conviértelo en frontmatter entre líneas ---. Las pestañas que
+solo agrupan otras no se exportan. Al final dime cuántos archivos
+lleva el ZIP. No cambies nada del documento.
+```
+
+Tarda un par de minutos y no toca el documento. Sirve como copia de seguridad o para llevarte el coach a otra app.
 
 ### Microsoft 365 Copilot (beta)
 
