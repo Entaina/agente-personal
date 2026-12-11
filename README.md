@@ -113,7 +113,7 @@ un documento de Claude Docs:
    la entrevista de instalación y sigue sus pasos hasta el final.
 ```
 
-Guarda el enlace del documento en cuanto te lo dé: Claude no busca documentos por nombre. La copia lleva unos 20 minutos y puede necesitar que le digas «sigue». Al final, el instalador te dará el texto para las instrucciones del proyecto (fila «Instrucciones» → «Añadir») y el de la revisión diaria, que se crea en «Programadas» → «Nueva tarea» → «Configurar manualmente», con el proyecto «Coach» y el modo de aprobación «Automático»: corre en la nube, sin el ordenador encendido. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
+Guarda el enlace del documento en cuanto te lo dé: Claude no busca documentos por nombre. La copia lleva unos 20 minutos y puede necesitar que le digas «sigue». Al final, el instalador te dará el texto para las instrucciones del proyecto (fila «Instrucciones» → «Añadir») y te enseñará el de la revisión diaria. Cuando le des el OK, crea él mismo la tarea programada en el proyecto: corre en la nube, sin el ordenador encendido. Después lánzala una vez con «Ejecutar ahora» desde su ficha, para comprobar que funciona. Desde el móvil, abre el proyecto «Coach» y trabaja en él.
 
 También funciona en **Claude Code en la nube** (claude.ai/code o la pestaña Code de la app), en una sesión sin repositorio y con el mismo prompt. Allí la revisión puede leer tus conversaciones enteras, pero el texto de arranque hay que pegarlo al empezar cada sesión del coach.
 
