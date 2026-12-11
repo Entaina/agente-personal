@@ -14,10 +14,14 @@ Mantiene visible, al día y fiable el frente de ejecución del usuario: qué pro
 
 El test: **"¿puede acabarse?"** — sí → proyecto; no → área. Un proyecto normalmente empuja un área (lo declara en su frontmatter `area:`) o un goal; cuando el proyecto acaba, el área sigue ahí.
 
+**Subáreas**: un área puede colgar de otra declarando en su `area:` el área madre. Un solo nivel. Se ganan cuando un área se desborda, no se crean de entrada.
+
+**Archivo o carpeta**: cada proyecto o área empieza como un archivo (`projects/<nombre>.md`). Cuando tiene material propio además de su definición, pasa a carpeta: la definición va a `projects/<nombre>/README.md` y el material, dentro. El paso lo propone y lo hace project-manager con OK.
+
 ## Skills
 
-- **project-manager**: crea, actualiza, revisa y cierra proyectos y áreas durante la conversación, siempre con confirmación. En la revisión actúa como coach: cartera agrupada por área, estancados, áreas descuidadas, goals sin proyecto que los empuje. Es la única vía de escritura en `projects/` y `areas/`.
-- **project-learner**: detecta cada noche, en el log del día, proyectos nuevos, áreas que asoman y movimiento de los existentes (avances, decisiones, estados que mienten). Solo propone; las aprobadas se aplican vía project-manager.
+- **project-manager**: crea, actualiza, revisa, reorganiza y cierra proyectos y áreas durante la conversación, siempre con confirmación. En la revisión actúa como coach: cartera agrupada por área, estancados, áreas descuidadas, goals sin proyecto que los empuje. A demanda, propone una reorganización entera (áreas, subáreas, proyectos, paso a carpeta) en una tabla y aplica solo lo firmado. Es la única vía de escritura en `projects/` y `areas/`.
+- **project-learner**: detecta cada noche, en el log del día, proyectos nuevos, áreas que asoman, movimiento de los existentes (avances, decisiones, estados que mienten) y, como mucho una vez por noche y solo con señal comprobable, un reajuste de la estructura. Solo propone; las aprobadas se aplican vía project-manager.
 - **project-janitor**: audita `projects/` y `areas/` contra plantillas, mapa y logs — forma, registro y ciclo de vida (working estancados, pending eternos, done a medias, áreas descuidadas o mal archivadas). Reporta primero, arregla con aprobación.
 
 ## Orquestación

@@ -8,6 +8,24 @@ Las secciones de cada versión usan el vocabulario de las migraciones — **Aña
 
 Regla de oro de la actualización: **nunca toca contenido tuyo** — `ME.md`, `projects/`, `areas/`, `knowledge/`, `episodic/` ni `pokm/` — y **nunca borra** skills ni entradas que tú hayas creado. Solo añade y modifica lo que aquí se lista. Una operación **Migrado** puede mover o reformatear también skills tuyas, pero conservando su contenido íntegro y siempre con tu OK: migrar no es borrar.
 
+## [2.11.0] - 2026-12-11
+
+El coach te ayuda a ordenar lo que llevas. Pídele «revisa mis áreas y proyectos y propónme cómo organizarlos» y te enseña una tabla con lo que hay, dónde iría y por qué: áreas nuevas, subáreas, proyectos que cambian de área, fusiones y lo que pasa a carpeta. Solo mueve lo que apruebes, fila a fila. La revisión diaria también te propone un reajuste cuando lo ve en tus archivos o en el día (un área con más de cinco proyectos abiertos, proyectos sin área que van a lo mismo, dos áreas que se pisan, material nuevo de un proyecto que aún es un solo archivo), como mucho uno por noche. Dos reglas nuevas: un proyecto o un área es un archivo hasta que tiene material propio, y entonces pasa a carpeta con su ficha en `README.md`; y un área puede tener subáreas, de un solo nivel, marcadas con `area:`. La actualización no mueve nada tuyo. Cómo actualizar, en `migrations/2.11.0.md`.
+
+### Cambiado
+
+- `AIOS/skills/project-manager/SKILL.md` — subáreas, archivo o carpeta, y el modo «Reorganizar la cartera»: tabla de propuesta, aplicación por partes con firma, rechazos de fondo a `AIOS/propuestas-descartadas.md` y tope de una docena de cambios.
+- `AIOS/skills/project-learner/SKILL.md` — quinta detección, el reajuste de la estructura, solo con señal comprobable y una por noche.
+- `AIOS/skills/project-janitor/SKILL.md` — audita proyectos y áreas en archivo o en carpeta, el `area:` de las subáreas (un nivel), duplicados archivo/carpeta y carpetas sin `README.md`.
+- `AIOS/systems/proyectos-y-areas.md` — subáreas, archivo o carpeta y las dos vías de reorganizar.
+- `AIOS/Templates/area-template.md` — campo `area:` para el área madre de una subárea.
+- `AIOS/mapa-contenido.md` y `AIOS/mapa-skills.md` — lo anterior en las entradas de `projects/`, `areas/` y las skills; una sola entrada en el mapa por proyecto o área en carpeta.
+
+### Repo (no se aplica a tu carpeta)
+
+- README — cómo pedir la reorganización y la forma de `projects/` y `areas/`.
+- Tests — originales 2.10.1 de la migración y su comprobación; casos de comportamiento de la reorganización.
+
 ## [2.10.1] - 2026-12-11
 
 En Cowork, el coach crea él mismo la revisión diaria desde una conversación del proyecto «Coach», cuando le das el OK, y te da el enlace de su ficha. Hasta ahora tenías que crearla tú a mano en «Programadas»: se probó el 11-dic que la tarea creada por el coach queda ligada al proyecto, corre en la nube sin pedir aprobaciones y usa Claude Docs. La vía manual sigue como respaldo. En Claude Code en la nube no cambia nada: la tarea la sigues creando tú. Si ya tienes la revisión creada, no hagas nada. Cómo actualizar, en `migrations/2.10.1.md`.

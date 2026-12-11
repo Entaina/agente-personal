@@ -247,6 +247,24 @@ class PackageIntegrity(unittest.TestCase):
             with self.subTest(file=relative):
                 self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
 
+    def test_reorganize_migration_originals_are_pristine(self):
+        baseline = json.loads((ROOT / "tests/baseline-2.10.1.json").read_text())
+        directory = ROOT / "migrations/2.11.0/originals"
+        actual = {path.relative_to(directory).as_posix() for path in directory.rglob("*") if path.is_file()}
+        self.assertEqual(actual, set(baseline["originals"]))
+        for relative, digest in baseline["originals"].items():
+            with self.subTest(file=relative):
+                self.assertEqual(hashlib.sha256((directory / relative).read_bytes()).hexdigest(), digest)
+
+    def test_projects_and_areas_can_be_reorganized(self):
+        manager = (ROOT / "AIOS/skills/project-manager/SKILL.md").read_text()
+        for expected in ("**Reorganizar la cartera**", "## Archivo o carpeta", "**Subáreas.**", "README.md", "propuestas-descartadas.md"):
+            with self.subTest(expected=expected):
+                self.assertIn(expected, manager)
+        self.assertIn("**Reajuste de la estructura**", (ROOT / "AIOS/skills/project-learner/SKILL.md").read_text())
+        self.assertIn("dos formas válidas", (ROOT / "AIOS/skills/project-janitor/SKILL.md").read_text())
+        self.assertIn("area: {área madre", (ROOT / "AIOS/Templates/area-template.md").read_text())
+
     def test_cowork_coach_creates_the_review(self):
         guide = (ROOT / "AIOS/claude-nube.md").read_text()
         self.assertIn("**Cowork: créala tú**", guide)

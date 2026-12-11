@@ -2,6 +2,7 @@
 created: {AAAA-MM-DD}
 updated: {AAAA-MM-DD}
 status: active
+area: {área madre, solo si es una subárea}
 related: []
 ---
 # {Nombre del área}
