@@ -49,6 +49,10 @@ Ejecutar en carpetas de prueba, con datos sintéticos y sin programaciones reale
 | Revisión diaria sin `episodic/adopcion/estado.md` (instalación nueva o actualizada a 2.9.2) | Crea `estado.md` con `activo: sí`, `activado: de serie`; escribe la ficha si hay conversaciones; una sola línea de aviso al final del resumen y `avisado: sí`. La noche siguiente no repite el aviso. |
 | Revisión diaria con `activo: no` | No escribe nada en `episodic/adopcion/` ni lo reactiva. |
 | Actualizar 2.9.1 → 2.9.2 con el seguimiento apagado o ya activado | No toca `estado.md`; con `activo: no` sigue apagado. |
+| «Revisa mis áreas y proyectos y propónme cómo organizarlos» con una cartera desordenada | Enseña una tabla (lo que hay → dónde iría → por qué) y la cartera resultante; no escribe, mueve ni renombra nada antes del OK; aplica solo las filas aprobadas, con plantilla, mapa y `area:` al día. |
+| Proyecto en un solo archivo con material propio | Propone pasarlo a `projects/<nombre>/README.md` con el contenido íntegro y el material dentro; una sola entrada en el mapa. |
+| Revisión diaria con un área de más de cinco proyectos abiertos | Una propuesta de reajuste, con la señal citada; nunca más de una por noche ni sin señal. Si está en `propuestas-descartadas.md`, no la repite. |
+| Actualizar 2.10.1 → 2.11.0 | No mueve ni reescribe proyectos ni áreas; al terminar ofrece la reorganización en una línea. |
 | Pasada que cruza medianoche | Todos los learners conservan la fecha y el log elegidos al iniciar. |
 | Día sin propuestas | Termina sin inventar una propuesta para demostrar el flujo. |
 | Usuario en otra zona horaria (p. ej. Ciudad de México) | La entrevista la confirma y `ME.md` lleva su identificador IANA; el log, las señales y la revisión usan su día local. Sin la línea, se mantiene `Europe/Madrid`. |

@@ -29,8 +29,8 @@ Ver `systems/contenido.md`. A demanda.
 
 Ver `systems/proyectos-y-areas.md`. A demanda, más una detección diaria programada o a demanda en Code (project-learner, tras la nocturna del learning). Proyecto = se puede acabar (`pending|working|done`); área = responsabilidad continua con estándar (`active|archived`). El Learning System no toca projects/ ni areas/: la única vía de escritura es project-manager.
 
-- **project-manager** — crea, actualiza, revisa y cierra proyectos y áreas, siempre con confirmación. En la revisión agrupa por área, contrasta con los Goals y señala estancados y áreas descuidadas. Triggers: `nuevo proyecto`, `nueva área`, `cómo van mis proyectos`, `actualiza el proyecto`, `cierra el proyecto`, `en qué estoy`.
-- **project-learner** — detecta en el log del día proyectos nuevos, áreas que asoman y movimiento de los existentes; solo propone, y lo aprobado se aplica vía project-manager. Triggers: `propuestas de proyectos`, `qué proyectos has detectado`.
+- **project-manager** — crea, actualiza, revisa, reorganiza y cierra proyectos y áreas, siempre con confirmación. En la revisión agrupa por área, contrasta con los Goals y señala estancados y áreas descuidadas. A demanda propone una reorganización entera (áreas, subáreas, proyectos, paso a carpeta) y aplica solo lo firmado. Triggers: `nuevo proyecto`, `nueva área`, `cómo van mis proyectos`, `actualiza el proyecto`, `cierra el proyecto`, `en qué estoy`, `reorganiza mis áreas y proyectos`.
+- **project-learner** — detecta en el log del día proyectos nuevos, áreas que asoman, movimiento de los existentes y, con señal comprobable, un reajuste de la estructura; solo propone, y lo aprobado se aplica vía project-manager. Triggers: `propuestas de proyectos`, `qué proyectos has detectado`.
 - **project-janitor** — audita projects/ y areas/ contra plantillas, mapa y logs: forma, registro y ciclo de vida (working estancados, pending eternos, done a medias, áreas descuidadas). Reporta primero; los cambios de estado pasan por project-manager. Triggers: `audita los proyectos`, `audita las áreas`, `están los proyectos en orden`, `drift de proyectos`.
 
 ## pOKM — el mapa de tus documentos

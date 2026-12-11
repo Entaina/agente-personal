@@ -165,6 +165,7 @@ Copilot te pedirá aprobación para crear carpetas y subir archivos: en el prime
 - Si quieres que el coach encuentre tus documentos sin darle rutas, pídele «haz el mapa de mis documentos». Es el pOKM: decides qué carpetas entran, con qué detalle y qué queda fuera; tus archivos no se mueven y el mapa se pone al día solo en la revisión diaria. Es opcional, y en Amazon Quick está en prueba.
 - El seguimiento de adopción (beta) viene activado: la revisión diaria deja en `episodic/adopcion/` una nota de cómo trabajas con la IA, sin preguntarte nada. La primera vez te lo dice, y si no la quieres basta con «desactiva el seguimiento de adopción». En Microsoft 365 Copilot sigue siendo a petición. La nota es tuya: pídele «cómo voy con la IA» para leerla y «prepara el informe de adopción» para enviársela a tu entrenador. No sale de tu carpeta si no la envías tú.
 - La revisión diaria aprende de ti y detecta proyectos y avances. Cowork, GPT local y Amazon Quick ejecutan ambas fases en una sola tarea para que terminen en orden; en Claude Code es `/coach-review`, que también se puede programar. En Quick, esa tarea es una rutina que necesita el ordenador encendido y la app abierta a su hora: prográmala dentro de tu jornada. Configúrala solo en una app por carpeta y mantén el ordenador y la app abiertos.
+- Para poner orden en lo que llevas, pídele «revisa mis áreas y proyectos y propónme cómo organizarlos». Te enseña una tabla con lo que hay, dónde iría y por qué (áreas, subáreas, proyectos, lo que pasa a carpeta) y solo mueve lo que apruebes. La revisión diaria también te propone un reajuste cuando ve que un área se ha desbordado o que hay proyectos sin sitio, como mucho uno por noche.
 - Revisa las propuestas y contesta sí o no. Los cambios duraderos requieren tu permiso; el registro diario y los Pendientes se actualizan directamente. El log indica si solo se pudo consultar parte del historial. No disponer del historial no significa que no hayas trabajado.
 
 ## Actualización
@@ -201,8 +202,8 @@ Actualiza mi coach con los últimos cambios del repositorio, sin tocar nada mío
 - `AIOS/microsoft-copilot.md` — el coach en Microsoft 365 Copilot (beta): carpeta de OneDrive, instrucciones del proyecto de Cowork, instalación desde un ZIP, registro de sesiones y revisión como automatización.
 - `AIOS/claude-code.md` — instalación de skills, registro de sesiones y revisión en Claude Code. Su adaptador local está en `AIOS/integrations/claude_code.py`; se ejecuta solo al activar Code.
 - `ME.md` — quién eres y cómo trabajar contigo. Lo rellena la entrevista; es tuyo.
-- `projects/` — tus proyectos: cosas con final, con estado (pending, working, done).
-- `areas/` — tus áreas de responsabilidad: lo que no se acaba y hay que mantener bien.
+- `projects/` — tus proyectos: cosas con final, con estado (pending, working, done). Cada uno es un archivo hasta que tiene material propio; entonces pasa a carpeta, con su ficha en `README.md`.
+- `areas/` — tus áreas de responsabilidad: lo que no se acaba y hay que mantener bien. Un área puede tener subáreas, de un solo nivel.
 - `knowledge/` — tu mundo: clientes, personas, equipo. Nace vacía y crece con tu firma.
 - `pokm/` — el mapa de tus documentos, si lo activas. No existe hasta entonces; dice dónde está cada cosa, sin copiarla.
 - `episodic/logs/` — un log por día, escrito por el coach.

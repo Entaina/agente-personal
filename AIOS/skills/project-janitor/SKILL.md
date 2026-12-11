@@ -16,7 +16,7 @@ metadata:
   system: proyectos-y-areas
   status: active
   created: "2026-06-11"
-  updated: "2026-06-11"
+  updated: "2026-12-11"
 ---
 # project-janitor
 
@@ -39,7 +39,7 @@ Los archivos de `projects/` son la fuente de verdad sobre qué proyectos hay; la
 
 ### 1. Escanear
 
-Lee cada `.md` de `projects/` y `areas/`. Extrae frontmatter y secciones. Anota archivos con YAML roto.
+Lee cada proyecto y cada área en sus dos formas válidas: un archivo (`projects/<nombre>.md`) o una carpeta con su definición en `README.md` (`projects/<nombre>/README.md`). El resto de archivos de una carpeta es material del proyecto, no otro proyecto: no lo audites contra la plantilla. Extrae frontmatter y secciones. Anota archivos con YAML roto.
 
 ### 2. Lado archivo
 
@@ -53,6 +53,8 @@ Lee cada `.md` de `projects/` y `areas/`. Extrae frontmatter y secciones. Anota 
 - Todo proyecto y toda área tienen su entrada en la Navegación de `mapa-contenido.md`.
 - Toda entrada del mapa apunta a un archivo que existe.
 - El campo `area:` de cada proyecto apunta a un área que existe (o está vacío).
+- El campo `area:` de un área (subárea) apunta a un área que existe y que no es a su vez subárea: un solo nivel.
+- Un mismo nombre no existe a la vez como archivo y como carpeta (`projects/x.md` y `projects/x/`), ni una carpeta de proyecto o área sin `README.md`.
 
 ### 4. Lado ciclo de vida
 
@@ -61,6 +63,7 @@ Lee cada `.md` de `projects/` y `areas/`. Extrae frontmatter y secciones. Anota 
 - `done` con Siguientes pasos sin marcar → ¿se cerraron de verdad?
 - Área `active` cuyas Señales de salud llevan tiempo sin buena pinta en los logs → área descuidada, avisa.
 - Área `archived` con proyectos `working` apuntándole → algo no cuadra.
+- Área `archived` con subáreas `active` → algo no cuadra.
 - Pendientes de `ME.md` que referencian proyectos `done` → propuesta de limpieza.
 
 ### 5. Reporte
@@ -86,6 +89,7 @@ Espera la aprobación del usuario antes de tocar nada.
 ### 6. Arreglo (con aprobación)
 
 - **Arreglos seguros**: registrar proyectos en el mapa, retirar entradas huérfanas, completar frontmatters mecánicos (fechas).
+- **Se reporta y se propone vía project-manager**: duplicados archivo/carpeta, carpetas sin `README.md` y subáreas de más de un nivel.
 - **Se reporta pero NO se auto-arregla**: cambios de `status` (decisión del usuario, vía project-manager), contenido de secciones (Objetivo vacío necesita al usuario), limpieza de Pendientes en ME.md (se propone, no se aplica).
 
 ## Qué produce
